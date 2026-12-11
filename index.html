@@ -1048,27 +1048,33 @@
   </style>
 
   <style id="growth-calendar-css">
-    #growth-calendar{padding:26px 24px 24px!important}
-    #growth-calendar .gc-help{margin:14px 0 0;color:#c4d5de;font-size:13px;line-height:1.5}
-    #growth-calendar .gc-days{display:flex;gap:7px;overflow-x:auto;padding:14px 0 6px;scroll-snap-type:x proximity}
-    #growth-calendar .gc-days button{flex:none;scroll-snap-align:start;min-width:58px;padding:8px 6px;border:1px solid #bde9e044;border-radius:10px;background:#ffffff0d;color:#fff;font:700 11px Manrope,sans-serif;cursor:pointer;text-align:center;line-height:1.35}
-    #growth-calendar .gc-days button b{display:block;font-size:18px}
-    #growth-calendar .gc-days button[aria-pressed="true"]{background:#087f78;border-color:#76d9c7}
-    #growth-calendar .gc-times{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px;max-height:190px;overflow-y:auto}
-    #growth-calendar .gc-times button{padding:9px 4px;border:1px solid #76d9c7;border-radius:8px;background:transparent;color:#d9fff6;font:700 12px Manrope,sans-serif;cursor:pointer}
-    #growth-calendar .gc-times button:hover{background:#087f78}
-    #growth-calendar .gc-form{display:grid;gap:11px;margin-top:14px}#growth-calendar .gc-form[hidden],#growth-calendar .gc-done[hidden],#growth-calendar .gc-step[hidden]{display:none}
-    #growth-calendar .gc-picked{margin:0;color:#fff;font:800 15px Manrope,sans-serif}
-    #growth-calendar .gc-form label{display:grid;gap:5px;color:#c4d5de;font-size:11px;font-weight:700}
-    #growth-calendar .gc-form input[type=text],#growth-calendar .gc-form input[type=email],#growth-calendar .gc-form input[type=tel]{width:100%;margin:0;padding:10px;border:1px solid #bde9e044;border-radius:8px;background:#ffffff14;color:#fff;font:inherit;font-size:13px}
-    #growth-calendar .gc-form .gc-consent{display:flex;align-items:flex-start;gap:8px;font-weight:500;line-height:1.45}#growth-calendar .gc-consent input{margin-top:2px;flex:none}
-    #growth-calendar .gc-error{margin:0;min-height:0;color:#ffb4b4;font-size:12px}#growth-calendar .gc-error:empty{display:none}
-    #growth-calendar .gc-actions{display:flex;gap:8px}
-    #growth-calendar .gc-actions button{padding:10px 16px;border-radius:8px;font:700 13px Manrope,sans-serif;cursor:pointer;border:1px solid #76d9c7;background:#087f78;color:#fff}
-    #growth-calendar .gc-actions #gc-back{background:transparent;color:#d9fff6}
+    #growth-investment .investment-grid{grid-template-columns:1fr 1.05fr!important;gap:56px!important}
+    #growth-investment #growth-calendar{padding:36px 34px 32px;background:#fff;border:1px solid #d6e4ea;box-shadow:0 28px 70px #020e1d66;min-height:520px}
+    #growth-investment #growth-calendar:before{background:linear-gradient(90deg,transparent,#10a899,transparent)}
+    #growth-calendar .investment-label{color:#0b7f74;font-size:12px}
+    #growth-calendar .gc-help{margin:16px 0 0;color:#42586a;font-size:15px;line-height:1.5}
+    #growth-calendar .gc-days{display:flex;gap:9px;overflow-x:auto;padding:16px 0 8px;scroll-snap-type:x proximity}
+    #growth-calendar .gc-days button{flex:none;scroll-snap-align:start;min-width:72px;padding:11px 8px;border:1px solid #cfdde4;border-radius:12px;background:#f4f8fa;color:#0c2d43;font:700 12px Manrope,sans-serif;cursor:pointer;text-align:center;line-height:1.4}
+    #growth-calendar .gc-days button b{display:block;font-size:24px}
+    #growth-calendar .gc-days button:hover{border-color:#10a899}
+    #growth-calendar .gc-days button[aria-pressed="true"]{background:#087f78;border-color:#087f78;color:#fff}
+    #growth-calendar .gc-times{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;max-height:280px;overflow-y:auto;padding:2px}
+    #growth-calendar .gc-times button{padding:13px 6px;border:1px solid #10a899;border-radius:10px;background:#fff;color:#0b7f74;font:700 15px Manrope,sans-serif;cursor:pointer}
+    #growth-calendar .gc-times button:hover{background:#087f78;color:#fff}
+    #growth-calendar .gc-form{display:grid;gap:14px;margin-top:18px}#growth-calendar .gc-form[hidden],#growth-calendar .gc-done[hidden],#growth-calendar .gc-step[hidden]{display:none}
+    #growth-calendar .gc-picked{margin:0;color:#0c2d43;font:800 18px/1.35 Manrope,sans-serif}
+    #growth-calendar .gc-form label{display:grid;gap:6px;color:#42586a;font-size:13px;font-weight:700}
+    #growth-calendar .gc-form input[type=text],#growth-calendar .gc-form input[type=email],#growth-calendar .gc-form input[type=tel]{width:100%;margin:0;padding:13px 14px;border:1px solid #cfdde4;border-radius:10px;background:#fff;color:#0c2d43;font:inherit;font-size:15px}
+    #growth-calendar .gc-form .gc-consent{display:flex;align-items:flex-start;gap:10px;font-weight:500;line-height:1.5}#growth-calendar .gc-consent input{margin-top:3px;flex:none}
+    #growth-calendar .gc-error{margin:0;color:#b42318;font-size:13px}#growth-calendar .gc-error:empty{display:none}
+    #growth-calendar .gc-actions{display:flex;gap:10px}
+    #growth-calendar .gc-actions button{padding:13px 22px;border-radius:10px;font:700 15px Manrope,sans-serif;cursor:pointer;border:1px solid #087f78;background:#087f78;color:#fff}
+    #growth-calendar .gc-actions #gc-back{background:#fff;color:#0b7f74}
     #growth-calendar .gc-actions button:disabled{opacity:.6;cursor:not-allowed}
-    #growth-calendar .gc-done{margin:16px 0 0;color:#fff;font:700 15px/1.5 Manrope,sans-serif}
+    #growth-calendar .gc-done{margin:20px 0 0;color:#0c2d43;font:700 18px/1.5 Manrope,sans-serif}
     #growth-calendar button:focus-visible,#growth-calendar input:focus-visible{outline:2px solid #19c7b7;outline-offset:2px}
+    @media(max-width:850px){#growth-investment .investment-grid{grid-template-columns:1fr!important}}
+    @media(max-width:700px){#growth-investment #growth-calendar{padding:26px 20px;min-height:0}#growth-calendar .gc-times{grid-template-columns:repeat(2,1fr)}}
   </style>
   <script>
     (function(){var root=document.getElementById('growth-calendar');if(!root)return;
