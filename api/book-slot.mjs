@@ -26,6 +26,45 @@ async function validToken(contactId, token) {
   return actual.length === sig.length && actual === sig;
 }
 
+function cleanLead(raw) {
+  const text = (value, max) => (typeof value === "string" ? value.trim().slice(0, max) : "");
+  const lead = {
+    name: text(raw?.name, 100),
+    email: text(raw?.email, 200).toLowerCase(),
+    phone: text(raw?.phone, 30).replace(/[^\d+]/g, ""),
+    company: text(raw?.company, 150),
+  };
+  const digits = lead.phone.replace(/\D/g, "");
+  if (!lead.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(lead.email)) return null;
+  if (digits.length < 10 || digits.length > 15) return null;
+  if (raw?.consent !== true) return null;
+  return lead;
+}
+
+async function createContact(lead) {
+  const parts = lead.name.split(/\s+/);
+  const res = await fetch(`${GHL}/contacts/`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${process.env.GHL_API_KEY}`,
+      Version: "2021-07-28",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      firstName: parts[0],
+      lastName: parts.slice(1).join(" ") || undefined,
+      email: lead.email,
+      phone: lead.phone,
+      companyName: lead.company || undefined,
+      locationId: process.env.GHL_LOCATION_ID,
+      source: "savvy-website-calendar",
+      tags: ["savvy-website-lead", "calendar-consented"],
+    }),
+  });
+  const data = await res.json().catch(() => ({}));
+  return data?.contact?.id ?? data?.meta?.contactId ?? null;
+}
+
 export default {
   async fetch(request) {
     if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
@@ -40,25 +79,43 @@ export default {
       return json({ error: "invalid_request" }, 400);
     }
 
-    const { contactId, token, startTime } = body ?? {};
+    const { token, startTime, lead } = body ?? {};
+    let contactId = body?.contactId;
     const start = new Date(startTime);
     const now = Date.now();
     if (
-      typeof contactId !== "string" ||
-      !/^[A-Za-z0-9]{10,40}$/.test(contactId) ||
       Number.isNaN(start.getTime()) ||
       start.getTime() < now ||
       start.getTime() > now + 15 * 24 * 60 * 60 * 1000
     ) {
       return json({ error: "invalid_request" }, 400);
     }
-    if (!(await validToken(contactId, token))) return json({ error: "invalid_request" }, 403);
+    // Chat path: contact already created and signed. Calendar path: contact comes from the form.
+    const cleaned = lead ? cleanLead(lead) : null;
+    if (lead) {
+      if (!cleaned) return json({ error: "invalid_request" }, 400);
+    } else if (
+      typeof contactId !== "string" ||
+      !/^[A-Za-z0-9]{10,40}$/.test(contactId) ||
+      !(await validToken(contactId, token))
+    ) {
+      return json({ error: "invalid_request" }, 403);
+    }
 
     const ip = (request.headers.get("x-forwarded-for") || "unknown").split(",")[0].trim();
     const recent = (requestCounts.get(ip) || []).filter((time) => now - time < WINDOW_MS);
     if (recent.length >= MAX_REQUESTS_PER_WINDOW) return json({ error: "rate_limited" }, 429);
     recent.push(now);
     requestCounts.set(ip, recent);
+
+    if (cleaned) {
+      try {
+        contactId = await createContact(cleaned);
+      } catch {
+        contactId = null;
+      }
+      if (!contactId) return json({ error: "booking_failed" }, 502);
+    }
 
     const tz = process.env.GHL_TIMEZONE || "America/New_York";
     const end = new Date(start.getTime() + 30 * 60 * 1000);

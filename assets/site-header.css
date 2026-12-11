@@ -1,0 +1,21 @@
+/* Shared Savvy Producer site header */
+.site-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(15,42,64,.08)}
+.site-header .site-nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.site-header .brand{display:flex;flex:none;align-items:center;gap:8px;color:#071b3a;text-decoration:none}
+.site-header .brand-logo-mark{display:block;flex:none;width:60px;height:56px;margin-right:4px;background:linear-gradient(155deg,#123b68 0%,#176b8b 48%,#18b7a6 100%);-webkit-mask:url('savvy-logo.png') center/contain no-repeat;mask:url('savvy-logo.png') center/contain no-repeat}
+.site-header .brand .brand-wordmark{display:inline-flex;align-items:baseline;gap:0;color:#071b3a;font:800 24px/1 Manrope,sans-serif;letter-spacing:-.055em;white-space:nowrap}
+.site-header .brand-wordmark span{font-weight:800}
+.site-header .brand-wordmark em{color:#071b3a;font-style:normal;font-weight:400;letter-spacing:-.045em}
+.site-header .links{display:flex;align-items:center;gap:28px;flex-shrink:0;white-space:nowrap;color:#43556a;font-size:13px;font-weight:600;transform:translateX(10px)}
+.site-header .links a{color:inherit;text-decoration:none;transition:color .18s ease}
+.site-header .links a:hover{color:#078e83}
+.site-header .chat-launch.header-chat{position:relative;right:auto;bottom:auto;z-index:auto;display:flex;flex:none;align-items:center;gap:9px;padding:12px 14px;border:1px solid #c7e5f488;border-radius:9px;background:linear-gradient(112deg,#ffffff38 0%,#d9efff14 13%,transparent 31%),radial-gradient(ellipse at 82% 30%,#155367 0%,transparent 58%),linear-gradient(120deg,#091a30 0%,#0d2944 68%,#0d3a48 100%);box-shadow:0 8px 20px #10a89938;color:#fff;font:700 12px 'DM Sans',sans-serif;text-decoration:none;white-space:nowrap;animation:site-chat-pulse 4.5s ease-in-out infinite}
+.site-header .chat-label{display:flex;flex-direction:column;align-items:flex-start;gap:2px;line-height:1.1}
+.site-header .chat-label strong{font-size:13px;font-weight:800}
+.site-header .chat-status-dot{display:block;flex:none;width:9px;height:9px;border-radius:50%;background:#56e68c;box-shadow:0 0 0 3px #56e68c28,0 0 12px #56e68caa}
+@keyframes site-chat-pulse{0%,100%{box-shadow:0 7px 18px #10a89930,0 0 0 0 #10a89900}50%{box-shadow:0 0 0 4px #10a89920,0 10px 24px #10a89965,0 0 18px #10a89945}}
+.site-header .menu{display:none;border:0;background:transparent;color:#0b1c33;font-size:24px;line-height:1;cursor:pointer;padding:8px}
+@media(max-width:1000px){.site-header .links{display:none}.site-header .menu{display:block}.site-header .chat-launch.header-chat{margin-left:auto}.site-header .links.is-open{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:18px 22px;background:#fff;transform:none;border-bottom:1px solid #dfe7eb;box-shadow:0 12px 22px #102b4712}}
+@media(max-width:700px){.site-header .site-nav{height:66px;gap:8px}.site-header .brand-logo-mark{width:44px;height:42px}.site-header .brand-wordmark{font-size:22px}.site-header .chat-launch.header-chat{padding:8px 10px;gap:6px}.site-header .chat-label strong{font-size:11px}}
+@media(max-width:390px){.site-header .brand-wordmark{font-size:19px}.site-header .brand-logo-mark{width:40px;height:38px}.site-header .chat-launch.header-chat{padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.site-header .chat-launch.header-chat{animation:none}}
