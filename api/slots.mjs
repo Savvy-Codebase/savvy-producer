@@ -8,6 +8,17 @@ function json(body, status = 200) {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
+// One slot per half hour, 9:00 AM to 4:30 PM start times (calls run 30 min, ending by 5:00 PM), no 12:00-1:00 PM.
+function allowedTime(date, tz) {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: tz, hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(date);
+  const hour = Number(parts.find((p) => p.type === "hour").value);
+  const minute = Number(parts.find((p) => p.type === "minute").value);
+  if (minute !== 0 && minute !== 30) return false;
+  if (hour < 9 || hour >= 17) return false;
+  if (hour === 12) return false;
+  return true;
+}
+
 export default {
   async fetch(request) {
     if (request.method !== "GET") return json({ error: "method_not_allowed" }, 405);
@@ -38,7 +49,7 @@ export default {
         for (const slot of val.slots) {
           const startTime = typeof slot === "object" ? slot.startTime : slot;
           const t = new Date(startTime);
-          if (Number.isNaN(t.getTime()) || t.getTime() < now) continue;
+          if (Number.isNaN(t.getTime()) || t.getTime() < now || !allowedTime(t, tz)) continue;
           slots.push({
             startTime: t.toISOString(),
             label: t.toLocaleTimeString("en-US", { timeZone: tz, hour: "numeric", minute: "2-digit" }),
