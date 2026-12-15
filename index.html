@@ -648,7 +648,24 @@
   <div id="chatchoice" role="dialog" aria-label="Choose how to talk to Savvy"><div class="choicehead">How would you like to talk?</div><div class="choicebody"><button type="button" id="choicechat">Web chat<small>Type your questions, get a guided tour</small></button><button type="button" id="choicevoice">Voice chat<small>Talk to Savvy with your microphone</small></button></div><p id="chatchoicenote" aria-live="polite"></p></div>
   <div class="chatbox" id="chatbox" role="dialog" aria-label="Chat with Savvy"><div class="chathead"><i class="chat-status-dot" aria-hidden="true"></i><span><strong>Chat with Savvy Producer</strong></span><button class="chatclose" id="chatclose" type="button" aria-label="Close chat">×</button></div><div id="chatlog" aria-live="polite"></div><div id="chatchips"><button type="button" data-stop="growth-pillars" data-label="Agency growth">How can I build my agency?</button><button type="button" data-keep data-ask="I’d like to book an agency growth call with Savvy Producer.">Book a growth call</button><button type="button" data-stop="about-preview" data-label="About Savvy Producer">Who is Savvy Producer?</button><button type="button" data-stop="growth-approach" data-label="The Savvy perspective" data-ask="Give me a tour of the site.">Site tour</button></div><form id="chatform"><input id="chatinput" type="text" maxlength="1000" autocomplete="off" placeholder="What are your agency growth goals?" aria-label="Message Savvy"><button type="submit">Send</button></form><div id="chatstatus"></div></div>
   <script>
-    (function(){var visual=document.getElementById('launchVisual'),video=document.getElementById('heroLaunchVideo'),embed=document.getElementById('heroYouTubeEmbed');if(!visual||!video)return;visual.classList.add('video-revealed');if(window.matchMedia('(max-width:700px)').matches){video.pause();return}var play=function(){var playback=video.play();if(playback&&playback.catch)playback.catch(function(){video.controls=true})};video.addEventListener('ended',function(){if(!embed)return;visual.classList.add('youtube-loading');embed.addEventListener('load',function(){visual.classList.add('youtube-revealed')},{once:true});embed.src=embed.dataset.src});if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)play()})();
+    (function(){
+      var visual=document.getElementById('launchVisual'),video=document.getElementById('heroLaunchVideo'),embed=document.getElementById('heroYouTubeEmbed');
+      if(!visual||!video)return;
+      var mobile=window.matchMedia('(max-width:700px)').matches;
+      visual.classList.add('video-revealed');
+      function startInterview(){
+        if(!embed||embed.hasAttribute('src'))return;
+        visual.classList.add('youtube-loading');
+        embed.addEventListener('load',function(){visual.classList.add('youtube-revealed')},{once:true});
+        embed.src=embed.dataset.src+(mobile?'&mute=1':'');
+      }
+      video.addEventListener('ended',startInterview);
+      if(mobile){video.pause();window.savvyStartHeroInterview=startInterview;return}
+      if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+        var playback=video.play();
+        if(playback&&playback.catch)playback.catch(function(){video.controls=true});
+      }
+    })();
     document.querySelectorAll('.faq button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
     (function(){var launch=document.getElementById('chatlaunch'),box=document.getElementById('chatbox'),log=document.getElementById('chatlog'),form=document.getElementById('chatform'),input=document.getElementById('chatinput'),status=document.getElementById('chatstatus'),chips=document.getElementById('chatchips'),send=form.querySelector('button'),
     convo=[],greeted=false,leadSaved=false,GREETING='Hi, I’m Savvy. I can help you think through your agency’s next stage of growth and book a conversation with Savvy Producer. What are you working toward?';

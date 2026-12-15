@@ -32,6 +32,7 @@
     finished=true;
     clearTimeout(timeout);
     video.pause();
+    if(typeof window.savvyStartHeroInterview==='function')window.savvyStartHeroInterview();
     intro.classList.add('is-ending');
     document.body.classList.remove('mobile-intro-playing');
     window.setTimeout(function(){intro.remove()},450);
