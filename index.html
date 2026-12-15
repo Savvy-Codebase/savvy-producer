@@ -454,6 +454,8 @@
       .hero-grid .hero-kicker{order:1}
       .hero-grid .hero-title{order:2}
       .hero-grid>.launch-visual{order:3;width:100vw;aspect-ratio:16/10;margin:28px calc(50% - 50vw) 0}
+      .hero-grid>.launch-visual.youtube-loading .launch-youtube-wrap{opacity:1;visibility:visible}
+      .interview-sound-button{position:absolute;z-index:5;left:50%;bottom:12px;transform:translateX(-50%);border:1px solid #d9f4ef;border-radius:999px;padding:10px 15px;background:#0b1c33e8;color:#fff;font:700 12px 'DM Sans',sans-serif;white-space:nowrap;cursor:pointer}
       .hero-grid>div:first-child>p{order:4}
       .hero-grid .hero-actions{order:5}
       .hero-grid .proofline{order:6}
@@ -652,12 +654,37 @@
       var visual=document.getElementById('launchVisual'),video=document.getElementById('heroLaunchVideo'),embed=document.getElementById('heroYouTubeEmbed');
       if(!visual||!video)return;
       var mobile=window.matchMedia('(max-width:700px)').matches;
+      var interviewWantsSound=false,soundButton;
       visual.classList.add('video-revealed');
+      function commandInterview(func){
+        if(embed&&embed.contentWindow)embed.contentWindow.postMessage(JSON.stringify({event:'command',func:func,args:[]}),'https://www.youtube-nocookie.com');
+      }
+      function showInterviewControl(){
+        if(!soundButton){
+          soundButton=document.createElement('button');
+          soundButton.type='button';
+          soundButton.className='interview-sound-button';
+          soundButton.textContent=interviewWantsSound?'Play interview with sound':'Play interview';
+          soundButton.addEventListener('click',function(){
+            if(interviewWantsSound)commandInterview('unMute');
+            commandInterview('playVideo');
+            soundButton.remove();
+          });
+          visual.querySelector('.launch-media-stage').appendChild(soundButton);
+        }
+      }
       function startInterview(withSound){
         if(!embed||embed.hasAttribute('src'))return;
+        if(mobile){
+          interviewWantsSound=!!withSound;
+          visual.classList.add('youtube-loading');
+          embed.addEventListener('load',function(){visual.classList.add('youtube-revealed');showInterviewControl()},{once:true});
+          embed.src=embed.dataset.src+'&mute=1';
+          return;
+        }
         visual.classList.add('youtube-loading');
         embed.addEventListener('load',function(){visual.classList.add('youtube-revealed')},{once:true});
-        embed.src=embed.dataset.src+(mobile?(withSound?'&mute=0':'&mute=1'):'');
+        embed.src=embed.dataset.src;
       }
       video.addEventListener('ended',function(){startInterview()});
       if(mobile){video.pause();window.savvyStartHeroInterview=startInterview;return}
