@@ -653,13 +653,13 @@
       if(!visual||!video)return;
       var mobile=window.matchMedia('(max-width:700px)').matches;
       visual.classList.add('video-revealed');
-      function startInterview(){
+      function startInterview(withSound){
         if(!embed||embed.hasAttribute('src'))return;
         visual.classList.add('youtube-loading');
         embed.addEventListener('load',function(){visual.classList.add('youtube-revealed')},{once:true});
-        embed.src=embed.dataset.src+(mobile?'&mute=1':'');
+        embed.src=embed.dataset.src+(mobile?(withSound?'&mute=0':'&mute=1'):'');
       }
-      video.addEventListener('ended',startInterview);
+      video.addEventListener('ended',function(){startInterview()});
       if(mobile){video.pause();window.savvyStartHeroInterview=startInterview;return}
       if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
         var playback=video.play();

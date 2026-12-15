@@ -32,6 +32,33 @@
     font:700 13px 'DM Sans',sans-serif;
     cursor:pointer;
   }
+  .mobile-rocket-intro .intro-start-screen{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-end;
+    gap:11px;
+    padding:24px 20px calc(82px + env(safe-area-inset-bottom));
+    background:linear-gradient(to bottom,#07192e05 35%,#07192ecb 100%);
+  }
+  .mobile-rocket-intro .intro-start-screen[hidden],.mobile-rocket-intro button[hidden]{display:none}
+  .mobile-rocket-intro .intro-start-screen p{
+    margin:0 0 4px;
+    color:#fff;
+    font:800 17px 'DM Sans',sans-serif;
+    text-align:center;
+  }
+  .mobile-rocket-intro .intro-start-screen button{
+    position:static;
+    width:min(260px,100%);
+    padding:13px 16px;
+    border-color:#ffffffc7;
+    background:#0eaaa0;
+    font-size:14px;
+  }
+  .mobile-rocket-intro .intro-start-screen button:last-child{background:#07192ed9}
   .mobile-rocket-intro .intro-sound-toggle{left:20px;right:auto}
 }
 @media (max-width:700px) and (prefers-reduced-motion:reduce){
