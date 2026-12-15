@@ -458,7 +458,8 @@
       .interview-sound-button{position:absolute;z-index:5;left:50%;bottom:12px;transform:translateX(-50%);border:1px solid #d9f4ef;border-radius:999px;padding:10px 15px;background:#0b1c33e8;color:#fff;font:700 12px 'DM Sans',sans-serif;white-space:nowrap;cursor:pointer}
       .hero-grid>div:first-child>p{order:4}
       .hero-grid .hero-actions{order:5}
-      .hero-grid .proofline{order:6}
+      .hero-grid .proofline{display:none}
+      .steps-ribbon .trustitem-ambition{display:none}
       .hero .hero-title{width:100%;min-width:0;padding-right:0;font-size:clamp(36px,11.5vw,48px);line-height:1.08;margin:12px 0 0}
       .hero-title .headline-line:first-child{font-size:1em;letter-spacing:-.015em;white-space:nowrap}
       .hero-title .headline-line:last-child{font-size:.82em;letter-spacing:.015em}
@@ -486,10 +487,10 @@
 
 
 
-    <div class="top steps-ribbon"><div class="wrap"><span class="trustlead">Build toward what matters</span><span class="trustitem"><i aria-hidden="true">◎</i> Share your ambition</span><span class="trustitem"><i aria-hidden="true">↗</i> Find perspective</span><span class="trustitem"><i aria-hidden="true">◉</i> Choose your next move</span></div></div>
+    <div class="top steps-ribbon"><div class="wrap"><span class="trustlead">Build toward what matters</span><span class="trustitem trustitem-ambition"><i aria-hidden="true">◎</i> Share your ambition</span><span class="trustitem"><i aria-hidden="true">↗</i> Find perspective</span><span class="trustitem"><i aria-hidden="true">◉</i> Choose your next move</span></div></div>
     </div>
 
-    <section class="review-section quality-section" id="agent-reviews" aria-labelledby="reviews-title"><div class="wrap"><div class="review-head"><span class="eyebrow">Agent experiences</span><h2 id="reviews-title">What Are Agents Saying?</h2><p>Real perspectives from agents working with the Savvy Team.</p></div><div class="review-carousel" data-review-carousel aria-label="Agent quotes"><div class="review-quote is-entering" aria-live="polite" aria-atomic="true"><blockquote data-review-quote>Our agents are setting appointments everyday now. GAME CHANGER</blockquote><div class="review-by"><img class="review-avatar" data-review-avatar src="assets/brian-avatar.png" alt=""><strong data-review-name>Brian P. · Boca Raton, FL</strong></div></div></div></div></section>
+    <section class="review-section quality-section" id="agent-reviews" aria-labelledby="reviews-title"><div class="wrap"><div class="review-head"><span class="eyebrow"><span class="desktop-review-copy">Agent experiences</span><span class="mobile-review-copy">Real Agent Perspectives</span></span><h2 id="reviews-title"><span class="desktop-review-copy">What Are Agents Saying?</span><span class="mobile-review-copy">Real perspectives from Agents</span></h2><p>Real perspectives from agents working with the Savvy Team.</p></div><div class="review-carousel" data-review-carousel aria-label="Agent quotes"><div class="review-quote is-entering" aria-live="polite" aria-atomic="true"><blockquote data-review-quote>Our agents are setting appointments everyday now. GAME CHANGER</blockquote><div class="review-by"><img class="review-avatar" data-review-avatar src="assets/brian-avatar.png" alt=""><strong data-review-name>Brian P. · Boca Raton, FL</strong></div></div></div></div></section>
 
 <section class="audience-section" id="who-we-work-with" aria-labelledby="audience-title"><div class="wrap"><div class="audience-head"><span class="eyebrow">Who we work with</span><h2 id="audience-title">Is Savvy A Good Fit for You?</h2><p>Growth looks different for every team. Find the support and next milestone that fit yours.</p></div><div class="audience-grid"><article class="audience-card"><div class="audience-title-row"><h3>Independent Agents</h3></div><div class="audience-goal"><span class="audience-goal-label">GOAL</span><strong>$750K</strong><span>Annual Written Premium</span></div><div class="audience-card-copy"><p>Ready to grow your book and income? Explore lead options, coaching, and follow-up systems that fit your market, and discuss how more production could increase commission potential.</p><a href="booking.html">Schedule a growth call <span aria-hidden="true">→</span></a></div></article><article class="audience-card"><div class="audience-title-row"><h3>Agencies</h3></div><div class="audience-goal"><span class="audience-goal-label">GOAL</span><strong>$10M+</strong><span>Annual Written Premium</span></div><div class="audience-card-copy"><p>Build toward your next agency milestone with a plan for lead flow, producer performance, and scalable systems. Stronger production can support greater revenue and team growth.</p><a href="booking.html">Schedule a call to map your next milestone <span aria-hidden="true">→</span></a></div></article><article class="audience-card"><div class="audience-title-row"><h3>Call Centers</h3></div><div class="audience-goal"><span class="audience-goal-label">GOAL</span><strong>$50M+</strong><span>Annual Written Premium</span></div><div class="audience-card-copy"><p>Scale production by aligning lead and live-transfer volume with staffing, conversion, and follow-up. A coordinated growth plan can expand written premium and revenue potential.</p><a href="booking.html">Schedule a call to plan your next target <span aria-hidden="true">→</span></a></div></article></div></div></section>
 
@@ -849,8 +850,9 @@
   </script>
   <style id="savvy-background-motif">
     /* Light sections borrow Stay Connected’s soft blue/teal wash and orbit rings. */
+    #agent-reviews .mobile-review-copy{display:none}
     #agent-reviews.review-section.quality-section{background-color:#fff!important;background-image:url("assets/section-2-rocket-clouds.png")!important;background-repeat:no-repeat!important;background-position:left 62%!important;background-size:130% 130%!important}
-    @media(max-width:700px){#agent-reviews.review-section.quality-section{background-position:left 62%!important;background-size:160% 130%!important}}
+    @media(max-width:700px){#agent-reviews.review-section.quality-section{padding-top:60px;background-position:center bottom!important;background-size:auto 70%!important}#agent-reviews .review-head{text-align:center}#agent-reviews .review-head .eyebrow{display:block;margin-bottom:20px}#agent-reviews .review-head h2{margin-top:0;font-size:clamp(26px,7.5vw,36px);text-wrap:balance}#agent-reviews .review-head p{margin-inline:auto}#agent-reviews .desktop-review-copy{display:none}#agent-reviews .mobile-review-copy{display:inline}}
     #contact.cta{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 8% 10%,#dcecf4 0%,transparent 38%),radial-gradient(ellipse at 94% 90%,#dceeea 0%,transparent 42%),linear-gradient(120deg,#f7fafb,#eef5f6 55%,#f7faf8)}
     #contact:before,#contact:after{content:"";position:absolute;z-index:0;pointer-events:none;border:1px solid #15536720;border-radius:50%}
     #contact:before{width:430px;height:430px;left:-220px;top:-280px;box-shadow:0 0 0 42px #1553670c,0 0 0 92px #0d3a4808}
@@ -983,7 +985,7 @@
     @media(max-width:700px){
       main>section:not(.hero){padding:54px 0!important}
       main>.hero-ribbon-shell>.hero .hero-grid{padding:54px 0!important}
-      main>#agent-reviews.review-section.quality-section{padding:26px 0!important}
+      main>#agent-reviews.review-section.quality-section{padding:60px 0 36px!important}
       main>#agent-reviews .review-quote{height:190px}
       main>#growth-pillars.quality-section.growth-content{padding-top:28px!important;padding-bottom:42px!important}
     }

@@ -8,7 +8,7 @@
   widget.setAttribute('aria-label','Savvy Chat');
   widget.setAttribute('aria-controls','mobile-chat-menu');
   widget.setAttribute('aria-expanded','false');
-  widget.innerHTML='<i class="chat-status-dot" aria-hidden="true"></i><span>Savvy Chat</span>';
+  widget.innerHTML='<i class="chat-status-dot" aria-hidden="true"></i><svg class="mobile-chat-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6 7.5h20v14H14l-6 4v-4H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 14h10m-10 4h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m22 7-2-4m5 4 2-3" stroke="#6BE4CD" stroke-width="1.6" stroke-linecap="round"/></svg><span class="mobile-chat-label">Savvy <b>Chat</b></span>';
 
   var menu=document.createElement('div');
   menu.id='mobile-chat-menu';
