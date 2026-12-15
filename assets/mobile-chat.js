@@ -67,17 +67,27 @@
     }
     var actions=document.querySelector('.hero .hero-actions');
     if(actions){
+      var startingTop=0;
       function placeWidget(){
         if(!window.matchMedia('(max-width:700px)').matches)return;
-        var rect=actions.getBoundingClientRect();
-        var top=rect.top+rect.height/2-widget.offsetHeight/2;
-        widget.style.top=Math.round(Math.max(12,Math.min(top,window.innerHeight-widget.offsetHeight-17)))+'px';
-        widget.style.bottom='auto';
+        if(window.scrollY>40){
+          widget.style.top='auto';
+          widget.style.bottom='17px';
+        }else{
+          widget.style.top=Math.round(Math.max(12,Math.min(startingTop,window.innerHeight-widget.offsetHeight-17)))+'px';
+          widget.style.bottom='auto';
+        }
         if(!menu.hidden)positionMenu();
       }
-      window.addEventListener('resize',placeWidget);
-      window.addEventListener('load',placeWidget);
-      placeWidget();
+      function measureWidget(){
+        var rect=actions.getBoundingClientRect();
+        startingTop=rect.top+window.scrollY+rect.height/2-widget.offsetHeight/2;
+        placeWidget();
+      }
+      window.addEventListener('scroll',placeWidget,{passive:true});
+      window.addEventListener('resize',measureWidget);
+      window.addEventListener('load',measureWidget);
+      measureWidget();
     }
     var chatBox=document.getElementById('chatbox');
     var voiceBox=document.getElementById('voicebox');
