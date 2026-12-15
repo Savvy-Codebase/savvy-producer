@@ -8,7 +8,7 @@
   widget.setAttribute('aria-label','Savvy Chat');
   widget.setAttribute('aria-controls','mobile-chat-menu');
   widget.setAttribute('aria-expanded','false');
-  widget.innerHTML='<i class="chat-status-dot" aria-hidden="true"></i><svg class="mobile-chat-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6 7.5h20v14H14l-6 4v-4H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 14h10m-10 4h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m22 7-2-4m5 4 2-3" stroke="#6BE4CD" stroke-width="1.6" stroke-linecap="round"/></svg><span class="mobile-chat-label">Savvy <b>Chat</b></span>';
+  widget.innerHTML='<svg class="mobile-chat-shape" viewBox="0 0 94 76" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="savvy-chat-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#176477"/><stop offset="1" stop-color="#091b32"/></linearGradient></defs><path d="M20 2H74Q92 2 92 20V48Q92 65 74 65H29Q20 65 15 72Q11 77 10 70V63Q2 58 2 48V20Q2 2 20 2Z" fill="url(#savvy-chat-fill)" stroke="#8de9df" stroke-width="2"/></svg><i class="chat-status-dot" aria-hidden="true"></i><span class="mobile-chat-label">Savvy <b>Chat</b></span>';
 
   var menu=document.createElement('div');
   menu.id='mobile-chat-menu';
@@ -66,35 +66,21 @@
       if(incomingChoice)incomingChoice.click();
     }
     var actions=document.querySelector('.hero .hero-actions');
-    var chatBox=document.getElementById('chatbox');
-    var voiceBox=document.getElementById('voicebox');
     if(actions){
-      var framePending=false;
       function placeWidget(){
-        framePending=false;
-        if(!window.matchMedia('(max-width:700px)').matches){
-          widget.style.removeProperty('bottom');
-          return;
-        }
+        if(!window.matchMedia('(max-width:700px)').matches)return;
         var rect=actions.getBoundingClientRect();
-        if(rect.top<window.innerHeight-90&&rect.bottom>120){
-          var bottom=window.innerHeight-(rect.top+rect.height/2+widget.offsetHeight/2);
-          widget.style.bottom=Math.max(12,Math.round(bottom))+'px';
-        }else{
-          widget.style.removeProperty('bottom');
-        }
+        var top=rect.top+rect.height/2-widget.offsetHeight/2;
+        widget.style.top=Math.round(Math.max(12,Math.min(top,window.innerHeight-widget.offsetHeight-17)))+'px';
+        widget.style.bottom='auto';
         if(!menu.hidden)positionMenu();
       }
-      function schedulePlacement(){
-        if(framePending)return;
-        framePending=true;
-        window.requestAnimationFrame(placeWidget);
-      }
-      window.addEventListener('scroll',schedulePlacement,{passive:true});
-      window.addEventListener('resize',schedulePlacement);
-      window.addEventListener('load',schedulePlacement);
-      schedulePlacement();
+      window.addEventListener('resize',placeWidget);
+      window.addEventListener('load',placeWidget);
+      placeWidget();
     }
+    var chatBox=document.getElementById('chatbox');
+    var voiceBox=document.getElementById('voicebox');
     if(chatBox){
       var syncChatState=function(){
         var open=chatBox.classList.contains('show')||(voiceBox&&voiceBox.classList.contains('show'));
