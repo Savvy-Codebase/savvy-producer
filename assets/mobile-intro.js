@@ -17,21 +17,50 @@
   source.src='assets/hero-space-launch.mp4';
   source.type='video/mp4';
   video.appendChild(source);
+  var soundtrack=document.createElement('audio');
+  soundtrack.src='assets/rocket-launch-soundtrack.wav';
+  soundtrack.preload='auto';
+  soundtrack.volume=0.65;
+  var soundToggle=document.createElement('button');
+  soundToggle.type='button';
+  soundToggle.className='intro-sound-toggle';
+  soundToggle.textContent='Sound on';
+  soundToggle.setAttribute('aria-pressed','false');
   var skip=document.createElement('button');
   skip.type='button';
   skip.textContent='Skip intro';
   intro.appendChild(video);
+  intro.appendChild(soundtrack);
+  intro.appendChild(soundToggle);
   intro.appendChild(skip);
   document.body.appendChild(intro);
   document.body.classList.add('mobile-intro-playing');
 
   var finished=false;
   var timeout;
+  var soundOn=false;
+  soundToggle.addEventListener('click',function(){
+    soundOn=!soundOn;
+    soundToggle.textContent=soundOn?'Sound off':'Sound on';
+    soundToggle.setAttribute('aria-pressed',String(soundOn));
+    if(soundOn){
+      soundtrack.currentTime=Math.min(video.currentTime,soundtrack.duration||video.currentTime);
+      var audioPlayback=soundtrack.play();
+      if(audioPlayback&&audioPlayback.catch)audioPlayback.catch(function(){
+        soundOn=false;
+        soundToggle.textContent='Sound on';
+        soundToggle.setAttribute('aria-pressed','false');
+      });
+    }else{
+      soundtrack.pause();
+    }
+  });
   function finish(){
     if(finished)return;
     finished=true;
     clearTimeout(timeout);
     video.pause();
+    soundtrack.pause();
     if(typeof window.savvyStartHeroInterview==='function')window.savvyStartHeroInterview();
     intro.classList.add('is-ending');
     document.body.classList.remove('mobile-intro-playing');

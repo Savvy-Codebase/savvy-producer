@@ -32,6 +32,7 @@
     font:700 13px 'DM Sans',sans-serif;
     cursor:pointer;
   }
+  .mobile-rocket-intro .intro-sound-toggle{left:20px;right:auto}
 }
 @media (max-width:700px) and (prefers-reduced-motion:reduce){
   .mobile-rocket-intro{transition:none}
