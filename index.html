@@ -480,7 +480,7 @@
   <header class="site-header"><nav class="site-nav wrap" aria-label="Main navigation"><a class="brand" href="#top" aria-label="Savvy Producer home"><span class="brand-logo-mark" aria-hidden="true"></span><span class="brand-wordmark"><span>Savvy</span><em>Producer</em></span></a><div class="links"><a href="#top">Home</a><a href="about.html">About</a><a href="#agent-reviews">Agent Reviews</a><a href="#growth-investment">Pricing</a><a href="75k/">Savvy Challenge</a><a href="#contact" data-open-chat>Contact</a></div><button class="chat-launch header-chat" id="chatlaunch" type="button" aria-controls="chatbox" aria-expanded="false"><i class="chat-status-dot" aria-hidden="true"></i><span class="chat-label"><strong>Live Chat Now</strong></span></button><button class="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button></nav></header>
   <main id="top">
     <div class="hero-ribbon-shell">
-    <section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow hero-kicker">Savvy Producer</span><h1 class="hero-title"><span class="headline-line">ROCKET FUEL</span><span class="headline-line">For Your Agency</span></h1><p>Grow with a partner who understands the work behind a strong agency. Bring us your ambition, your questions, and the next step you’re considering.</p><div class="hero-actions"><a class="btn" href="booking.html">Book a Growth Call <span>→</span></a><a class="btn light" href="about.html">Meet Savvy Producer</a></div><div class="proofline"><span><b class="check">✓</b> Built from industry experience</span><span><b class="check">✓</b> A connected Savvy ecosystem</span><span><b class="check">✓</b> A real conversation</span></div></div><div class="launch-visual" id="launchVisual" aria-label="Animated business messages followed by a rocket launch and interview video"><div class="launch-orbit launch-orbit-one"></div><div class="launch-orbit launch-orbit-two"></div><div class="launch-glow"></div><div class="launch-media-stage"><video class="launch-video" id="heroLaunchVideo" poster="hero-rocket.png" muted playsinline preload="metadata" aria-label="Rocket launching through a starfield"><source src="assets/hero-space-launch.mp4" type="video/mp4"><img src="hero-rocket.png" alt="A teal rocket lifting off"></video><div class="launch-youtube-wrap"><iframe id="heroYouTubeEmbed" title="Interview with Dameron Batson and TSP" data-src="https://www.youtube-nocookie.com/embed/ZsCcjNKSEWQ?start=544&amp;enablejsapi=1&amp;autoplay=1&amp;controls=1&amp;playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></div></section>
+    <section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow hero-kicker">Savvy Producer</span><h1 class="hero-title"><span class="headline-line">ROCKET FUEL</span><span class="headline-line">For Your Agency</span></h1><p>Grow with a partner who understands the work behind a strong agency. Bring us your ambition, your questions, and the next step you’re considering.</p><div class="hero-actions"><a class="btn" href="booking.html">Book a Growth Call <span>→</span></a><a class="btn light" href="about.html">Meet Savvy Producer</a></div><div class="proofline"><span><b class="check">✓</b> Built from industry experience</span><span><b class="check">✓</b> A connected Savvy ecosystem</span><span><b class="check">✓</b> A real conversation</span></div></div><div class="launch-visual" id="launchVisual" aria-label="Animated business messages followed by a rocket launch and interview video"><div class="launch-orbit launch-orbit-one"></div><div class="launch-orbit launch-orbit-two"></div><div class="launch-glow"></div><div class="launch-media-stage"><video class="launch-video" id="heroLaunchVideo" poster="hero-rocket.png" muted playsinline preload="metadata" aria-label="Rocket launching through a starfield"><source src="assets/hero-space-launch.mp4" type="video/mp4"><img src="hero-rocket.png" alt="A teal rocket lifting off"></video><div class="launch-youtube-wrap"><iframe id="heroYouTubeEmbed" title="Interview with Dameron Batson and TSP" data-src="https://www.youtube-nocookie.com/embed/ZsCcjNKSEWQ?start=544&amp;enablejsapi=1&amp;autoplay=1&amp;controls=1&amp;playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a class="hero-interview-link" href="https://www.youtube.com/watch?v=ZsCcjNKSEWQ&amp;t=544s" target="_blank" rel="noopener noreferrer">Watch the interview <span aria-hidden="true">↗</span></a></div></div></section>
     
     
 
@@ -648,6 +648,14 @@
     section{scroll-margin-top:80px}
     #chatchoice{position:fixed;z-index:29;right:24px;top:88px;width:300px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;display:none}#chatchoice.show{display:block}#chatchoice .choicehead{background:var(--navy);color:#fff;padding:14px 17px;font:700 14px Manrope}#chatchoice .choicebody{display:grid;gap:10px;padding:14px}#chatchoice button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);font:700 14px Manrope,sans-serif;text-align:left;cursor:pointer;transition:.2s}#chatchoice button:hover{border-color:var(--teal);background:var(--teal2)}#chatchoice button small{font:500 12px Inter,sans-serif;color:var(--muted)}#chatchoicenote{margin:0;padding:0 16px 14px;color:var(--muted);font-size:12px;min-height:0}#chatchoicenote:empty{display:none}
     @media(max-width:700px){#chatchoice{top:76px;right:12px;width:min(300px,calc(100% - 24px))}}
+    @media(max-width:700px){
+      .hero-grid>.launch-visual{background:radial-gradient(circle at 50% 55%,#155367 0%,#0b2942 65%,#091a30 100%)}
+      .hero-grid>.launch-visual .launch-video,.hero-grid>.launch-visual .launch-youtube-wrap{display:none}
+      .hero-grid>.launch-visual .launch-media-stage{opacity:1;visibility:visible;background:url('hero-rocket.png') center 51%/auto 135% no-repeat}
+      .hero-interview-link{position:absolute;z-index:5;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border:1px solid #b8ede2;border-radius:999px;background:#0b1c33e8;color:#fff;font-size:12px;font-weight:800;box-shadow:0 6px 20px #020e1d80}
+      .hero-interview-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    }
+    @media(min-width:701px){.hero-interview-link{display:none}}
     @media(max-width:700px){#chatbox{width:min(360px,calc(100% - 24px));top:auto;bottom:12px;right:12px;max-height:46vh}#chatlog{min-height:90px}section{scroll-margin-top:70px}}
   </style>
   <div id="chatchoice" role="dialog" aria-label="Choose how to talk to Savvy"><div class="choicehead">How would you like to talk?</div><div class="choicebody"><button type="button" id="choicechat">Web chat<small>Type your questions, get a guided tour</small></button><button type="button" id="choicevoice">Voice chat<small>Talk to Savvy with your microphone</small></button></div><p id="chatchoicenote" aria-live="polite"></p></div>
@@ -678,13 +686,7 @@
       }
       function startInterview(withSound){
         if(!embed||embed.hasAttribute('src'))return;
-        if(mobile){
-          interviewWantsSound=!!withSound;
-          visual.classList.add('youtube-loading');
-          embed.addEventListener('load',function(){visual.classList.add('youtube-revealed');showInterviewControl()},{once:true});
-          embed.src=embed.dataset.src+'&mute=1';
-          return;
-        }
+        if(mobile)return;
         visual.classList.add('youtube-loading');
         embed.addEventListener('load',function(){visual.classList.add('youtube-revealed')},{once:true});
         embed.src=embed.dataset.src;
@@ -1229,6 +1231,12 @@
     #what-to-expect .expect-cta .btn{background:#10a899!important;border-color:#087f78!important;color:#fff!important;box-shadow:0 9px 22px #10a89938!important}
     @media(max-width:850px){#what-to-expect .expect-layout{grid-template-columns:1fr;gap:24px}#what-to-expect .sectionhead{grid-column:1;grid-row:1;padding:0}#what-to-expect .sectionhead h2{max-width:640px}#what-to-expect .expect-steps{grid-column:1;grid-row:2}#what-to-expect .expect-cta{grid-column:1;grid-row:3;margin:0!important}}
     @media(max-width:700px){#what-to-expect.what-to-expect-section{padding:62px 0!important}#what-to-expect .sectionhead h2{font-size:clamp(34px,9vw,44px)}#what-to-expect .sectionhead>p{font-size:14px}#what-to-expect .step:nth-child(n){padding:16px 0 18px!important}#what-to-expect .step h3{font-size:16px}#what-to-expect .step p{font-size:12px}}
+  </style>
+  <style>
+    @media(max-width:700px) and (min-height:601px){
+      .hero .hero-title{font-size:clamp(43px,13.5vw,56px)}
+      .hero-grid>div:first-child>p{font-size:21px;line-height:1.55}
+    }
   </style>
 </body>
 </html>
