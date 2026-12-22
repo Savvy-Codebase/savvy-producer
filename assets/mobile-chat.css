@@ -1,4 +1,4 @@
-.mobile-live-chat,.mobile-chat-menu{display:none}
+.mobile-live-chat,.mobile-chat-menu,.mobile-chat-prompt,.hero-chat-slot{display:none}
 
 @media (max-width:700px){
   .site-header .chat-launch.header-chat{display:none}
@@ -44,6 +44,22 @@
   .mobile-chat-label b{display:block;font-weight:900;color:#8ff2df}
   .mobile-live-chat:hover,.mobile-live-chat:focus-visible{filter:drop-shadow(0 0 4px #a6eee2) drop-shadow(0 14px 18px #04192999);outline:none}
   .mobile-live-chat.chat-open{display:none}
+  .mobile-live-chat--hero{
+    position:relative;
+    right:auto;
+    bottom:auto;
+    z-index:1;
+    width:132px;
+    height:108px;
+    margin:0;
+    font-size:20px;
+  }
+  .mobile-live-chat--hero .chat-status-dot{top:13px;right:16px}
+  .mobile-live-chat--hero.chat-open{display:flex;visibility:hidden}
+  .hero-chat-slot{position:static;display:block;grid-column:2;grid-row:1/span 2;align-self:center;width:132px;height:108px}
+  .hero .hero-grid .hero-actions{position:relative}
+  .hero-grid .hero-actions .mobile-chat-prompt{position:absolute;bottom:0;left:0;display:block;width:100%;margin:0;white-space:nowrap;color:#d8eee9;font:700 12px/1.35 'DM Sans',sans-serif;text-align:center}
+  .mobile-live-chat--hero.is-floating{position:fixed;right:16px;bottom:16px;z-index:50;margin:0}
   .mobile-chat-menu{
     position:fixed;
     z-index:51;
