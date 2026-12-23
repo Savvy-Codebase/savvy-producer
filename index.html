@@ -480,7 +480,7 @@
   <link rel="stylesheet" href="assets/chaplan.css?v=1">
   <script src="assets/chaplan.js?v=1" defer></script>
 <style>#challenge-slide-title .title-desktop{display:none}</style>
-<link rel="stylesheet" href="assets/mobile-chat-fullpage.css?v=3">
+<link rel="stylesheet" href="assets/mobile-chat-fullpage.css?v=5">
 </head>
 <body>
   
@@ -716,7 +716,7 @@
     function save(){if(!phone.matches)return;try{localStorage.setItem(KEY,JSON.stringify({convo:convo,leadSaved:leadSaved}))}catch(e){}}
     function hideStarters(){chips.querySelectorAll('button:not([data-keep])').forEach(function(c){c.hidden=true})}
     function restore(){if(!phone.matches)return;try{var s=JSON.parse(localStorage.getItem(KEY));if(!s||!Array.isArray(s.convo)||!s.convo.length)return;convo=s.convo;leadSaved=!!s.leadSaved;convo.forEach(function(m){add(m.role==='user'?'user':'bot',m.content)});hideStarters();var kb=chips.querySelector('[data-keep]');if(kb&&leadSaved)kb.hidden=true}catch(e){}}
-    function syncView(){var vp=window.visualViewport;if(!vp||!phone.matches||!box.classList.contains('show')){box.style.top=box.style.height='';return}box.style.top=vp.offsetTop+'px';box.style.height=vp.height+'px';requestAnimationFrame(function(){log.scrollTop=log.scrollHeight})}
+    function syncView(){var vp=window.visualViewport;if(!vp||!phone.matches||!box.classList.contains('show')){box.style.top=box.style.height='';box.removeAttribute('data-kb');return}box.toggleAttribute('data-kb',document.documentElement.clientHeight-vp.height>150);box.style.top=vp.offsetTop+'px';box.style.height=vp.height+'px';requestAnimationFrame(function(){log.scrollTop=log.scrollHeight})}
     function lockPage(){document.body.style.overflow=phone.matches&&box.classList.contains('show')?'hidden':''}
     if(window.visualViewport){visualViewport.addEventListener('resize',syncView);visualViewport.addEventListener('scroll',syncView)}
     phone.addEventListener('change',function(){lockPage();syncView()});

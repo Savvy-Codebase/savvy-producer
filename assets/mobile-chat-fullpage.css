@@ -3,7 +3,9 @@
 @media (max-width:700px){
 html body #chatbox.chatbox{position:fixed!important;z-index:500!important;top:0;left:0!important;right:0!important;bottom:auto!important;width:100%!important;height:100vh;height:100dvh;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;box-sizing:border-box;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;font-family:'DM Sans',sans-serif;
   padding:calc(.85rem + env(safe-area-inset-top)) 1.1rem calc(.6rem + env(safe-area-inset-bottom))!important;
-  background:linear-gradient(180deg,rgba(11,28,51,0) 60%,rgba(11,28,51,.7) 82%,rgba(11,28,51,.94) 100%),linear-gradient(180deg,#0b1c33 0,#0b1c33 calc(100% - 177.8vw),rgba(11,28,51,0) calc(100% - 152vw)),#0b1c33 url('chat-backdrop.jpg') center bottom/100% auto no-repeat!important}
+  background:linear-gradient(180deg,rgba(11,28,51,0) 60%,rgba(11,28,51,.7) 82%,rgba(11,28,51,.94) 100%),linear-gradient(180deg,#0b1c33 0,#0b1c33 calc(100% - 177.8vw),rgba(11,28,51,0) calc(100% - 152vw)),#0b1c33 url('chat-backdrop.jpg') center bottom/100% auto no-repeat!important;
+  /* Photo and shading are sized to the screen, not the chat box, so the keyboard does not move them */
+  background:linear-gradient(180deg,rgba(11,28,51,0) 60%,rgba(11,28,51,.7) 82%,rgba(11,28,51,.94) 100%) left top/100% 100svh no-repeat,linear-gradient(180deg,#0b1c33 0,#0b1c33 calc(100% - 177.8vw),rgba(11,28,51,0) calc(100% - 152vw)) left top/100% 100svh no-repeat,#0b1c33 url('chat-backdrop.jpg') left top calc(100svh - 177.8vw)/100% auto no-repeat!important}
 html body #chatbox>.chathead{display:none!important}
 html body #chatbox>.mc-top{display:block;flex:none;text-align:center;color:#fff}
 .mc-bar{display:flex;justify-content:space-between;margin-bottom:.5rem}
@@ -32,6 +34,8 @@ html body #chatbox #chatform button{margin:0;padding:0 1.1rem;border-radius:0;ba
 html body #chatbox #chatform button:disabled{background:rgba(255,255,255,.08);color:rgba(255,255,255,.3);opacity:1}
 html body #chatbox #chatstatus{min-height:0;padding:.3rem 0 0;background:transparent;color:#ffd9a0;text-align:center}
 html body #chatbox #chatstatus:empty{display:none}
+html body #chatbox[data-kb]>#chatchips,html body #chatbox[data-kb]>.mc-hint{display:none!important}
+html body #chatbox[data-kb] #chatform{background:rgba(11,28,51,.88)}
 html body #chatbox>.mc-hint{display:block;flex:none;padding-top:.35rem;font-size:.65rem;color:rgba(255,255,255,.45);text-align:center}
 }
 @keyframes mc-live{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}50%{box-shadow:0 0 0 5px rgba(34,197,94,0)}}
