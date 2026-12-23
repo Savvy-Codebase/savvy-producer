@@ -27,21 +27,45 @@
 <link rel="stylesheet" href="assets/shared-footer.css">
   <link rel="stylesheet" href="assets/mobile-chat.css">
   <script src="assets/mobile-chat.js" defer></script>
+<link rel="stylesheet" href="assets/mobile-eyebrows.css">
+<style>
+.bio-stats{display:none}
+/* Phones only: rebuilt "Built on experience" section. */
+@media(max-width:700px){
+  .section.bio-section{padding:56px 0 60px}
+  .bio-section .bio-grid{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 6px;box-sizing:border-box}
+  .bio-section .bio-intro{display:contents}
+  .bio-section .section-label{display:flex;align-items:center;margin:0 0 28px}
+  .bio-section .section-label::before{content:"";flex:none;width:23px;height:2px;margin-right:10px;border-radius:2px;background:#10a899}
+  .bio-section h2{margin:0 0 26px;font-size:min(8.6vw,40px);line-height:1.14;letter-spacing:-.035em;text-wrap:balance}
+  .bio-section .bio-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 30px;padding:0;list-style:none}
+  .bio-stats li{padding:16px 6px;border:1px solid #dfe8eb;border-top:3px solid #10a899;border-radius:12px;background:#fff;text-align:center;box-shadow:0 10px 26px #102b470d}
+  .bio-stats strong{display:block;color:#0f2a40;font:800 min(8vw,34px)/1 Manrope;letter-spacing:-.03em}
+  .bio-stats span{display:block;margin-top:8px;color:#526274;font-size:12px;font-weight:600;line-height:1.35;text-wrap:balance}
+  .bio-section .bio-copy{padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+  .bio-section .bio-copy p{margin:0;font-size:17px;line-height:1.65}
+  .bio-bit{display:block;margin-bottom:18px;text-wrap:pretty}
+  .bio-bit.bio-lead{color:#0f2a40;font-size:19px;font-weight:600;line-height:1.55}
+  .bio-section .callout{order:1;margin:14px 0 0;padding:24px 22px;font-size:19px;line-height:1.55;border-left-width:4px}
+}
+</style>
+  <link rel="stylesheet" href="assets/chaplan.css?v=1">
+  <script src="assets/chaplan.js?v=1" defer></script>
 </head>
 <body>
-  <header class="site-header"><nav class="site-nav wrap" aria-label="Main navigation"><a class="brand" href="index.html#top" aria-label="Savvy Producer home"><span class="brand-logo-mark" aria-hidden="true"></span><span class="brand-wordmark"><span>Savvy</span><em>Producer</em></span></a><div class="links"><a href="index.html#top">Home</a><a href="about.html">About</a><a href="index.html#agent-reviews">Agent Reviews</a><a href="75k/">Savvy Challenge</a><a href="index.html?chat=open#top">Contact</a></div><a class="chat-launch header-chat" href="index.html?chat=open#top" aria-label="Live Chat Now"><i class="chat-status-dot" aria-hidden="true"></i><span class="chat-label"><strong>Live Chat Now</strong></span></a><button class="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button></nav></header>
+  <header class="site-header"><nav class="site-nav wrap" aria-label="Main navigation"><a class="brand" href="index.html#top" aria-label="Savvy Producer home"><span class="brand-logo-mark" aria-hidden="true"></span><span class="brand-wordmark"><span>Savvy</span><em>Producer</em></span></a><div class="links"><a href="index.html#top">Home</a><a href="about.html">About</a><a href="index.html#agent-reviews">Agent Reviews</a><a href="index.html#growth-investment">Pricing</a><a href="75k/">Savvy Challenge</a><a href="index.html?chat=open#top">Contact</a></div><a class="chat-launch header-chat" href="index.html?chat=open#top" aria-label="Live Chat Now"><i class="chat-status-dot" aria-hidden="true"></i><span class="chat-label"><strong>Live Chat Now</strong></span></a><button class="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button></nav></header>
   <main>
     <section class="hero" aria-labelledby="page-title"><div class="wrap hero-layout"><div class="hero-grid">
       <div><span class="eyebrow">About Savvy Producer</span><h1 id="page-title">Build Your Business<br><span class="hero-title-sub">with a Market Master</span></h1><p class="hero-copy">Growing a life insurance business takes more than buying leads. It takes a reliable way to reach prospects, a strong sales process, consistent marketing, and the systems to keep opportunities moving.</p></div>
       <aside class="profile-panel" aria-label="Jason Richter, owner of Savvy Producer">
-        <img class="profile-photo" src="assets/jason-speaking-natural.png" alt="Jason Richter speaking on stage in front of the LifeShield logo"><div class="profile-top"><div class="monogram" aria-hidden="true">JR</div><div><p class="profile-name">Jason Richter</p><p class="profile-role">Owner, Savvy Producer</p></div></div>
+        <span class="chaplan-frame" data-chaplan><img class="profile-photo" src="assets/jason-speaking-natural.png" data-mobile-still="assets/jason-about-chaplan-poster.png" alt="Jason Richter speaking on stage in front of the LifeShield logo"><video class="chaplan-video" data-src="assets/jason-about-chaplan.mp4" muted playsinline preload="none" poster="assets/jason-about-chaplan-poster.png" aria-hidden="true"></video></span><div class="profile-top"><div class="monogram" aria-hidden="true">JR</div><div><p class="profile-name">Jason Richter</p><p class="profile-role">Owner, Savvy Producer</p></div></div>
       </aside>
     </div><div class="stats" aria-label="Jason Richter's experience"><div class="stat"><strong>$500,000</strong><span>Savvy helps producers eclipse an annual income of $500k so they can live an empowered life.</span></div><div class="stat"><strong>$25,000,000</strong><span>Savvy helps larger Agencies and Call Centers exceed $25M in annual premium.</span></div><div class="stat"><strong>More than 26YRS</strong><span>in sales</span></div></div></div></section>
     <section class="section bio-section"><div class="wrap bio-grid">
-      <div class="bio-intro"><p class="section-label">Built on experience</p><h2>Practical insight, shaped by doing the work.</h2><div class="callout">His favorite part of the work is helping agents build their book of business and reach new heights in their careers.</div></div>
+      <div class="bio-intro"><p class="section-label">Built on experience</p><h2>Practical insight, shaped by doing the work.</h2><ul class="bio-stats" aria-label="Jason’s experience"><li><strong>26+</strong><span>Years in sales</span></li><li><strong>15</strong><span>Years as an active producer</span></li><li><strong>100s</strong><span>Of agents worked with</span></li></ul><div class="callout">His favorite part of the work is helping agents build their book of business and reach new heights in their careers.</div></div>
       <div class="bio-copy">
-        <p>Jason understands the work of growing an insurance business because he has built a successful career in the industry. Over more than 26 years in sales, he has gained experience in insurance, mortgage brokerage, sales leadership, and marketing. As a life insurance producer, Jason earned national recognition as a top performer and generated multi-millions in annualized premiums over 15 years as an active producer with cutting-edge technology he developed.</p>
-        <p>His experience has also made him a sought-after guest speaker at industry conferences, where he shares lessons from his success so other professionals can learn and grow. Jason has worked with hundreds of agents, who value his keen understanding of the business and practical guidance.</p>
+        <p><span class="bio-bit bio-lead">Jason understands the work of growing an insurance business because he has built a successful career in the industry.</span> <span class="bio-bit">Over more than 26 years in sales, he has gained experience in insurance, mortgage brokerage, sales leadership, and marketing.</span> <span class="bio-bit">As a life insurance producer, Jason earned national recognition as a top performer and generated multi-millions in annualized premiums over 15 years as an active producer with cutting-edge technology he developed.</span></p>
+        <p><span class="bio-bit">His experience has also made him a sought-after guest speaker at industry conferences, where he shares lessons from his success so other professionals can learn and grow.</span> <span class="bio-bit">Jason has worked with hundreds of agents, who value his keen understanding of the business and practical guidance.</span></p>
       </div>
     </div></section>
     <section class="section soft"><div class="wrap">

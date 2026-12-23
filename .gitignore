@@ -17,3 +17,6 @@ __pycache__/
 # Technical/source materials kept local for reference
 .local-reference/
 .vercel
+
+# Brand kit kept in this folder only, not in the repo
+brand-kit/

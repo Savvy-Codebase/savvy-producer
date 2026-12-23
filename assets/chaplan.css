@@ -1,0 +1,15 @@
+/* Chaplan living portraits are mobile-only; desktop photos keep their existing layout. */
+.chaplan-frame{display:contents}
+.chaplan-video{display:none}
+@media (max-width:700px){
+  .chaplan-frame{position:relative;display:block;overflow:hidden}
+  .chaplan-frame>img{display:block;width:100%;object-fit:cover}
+  #about-preview .chaplan-frame>img{margin:0!important}
+  .chaplan-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .55s ease;pointer-events:none}
+  .chaplan-frame.is-playing>.chaplan-video{opacity:1}
+  #about-preview .chaplan-frame>.chaplan-video{object-position:center top}
+  .profile-panel .chaplan-frame{margin-bottom:10px;border-radius:12px}
+  .profile-panel .chaplan-frame>.profile-photo{margin-bottom:0}
+  .profile-panel .chaplan-frame>.chaplan-video{object-position:center 42%;border-radius:12px}
+}
+@media (prefers-reduced-motion:reduce){.chaplan-video{display:none!important}}
