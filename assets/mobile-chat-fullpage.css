@@ -17,7 +17,7 @@ html body #chatbox .mc-bar button{width:auto;margin:0;padding:.35rem 0;border:0;
 .mc-sub i{width:.4rem;height:.4rem;border-radius:50%;background:#22c55e;animation:mc-live 2s ease-in-out infinite}
 html body #chatbox #chatlog{flex:1;min-height:0!important;margin:0 0 .5rem;padding:0!important;gap:.75rem;background:transparent!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.15) transparent}
 html body #chatbox #chatlog .msg{flex:none;max-width:90%;padding:.7rem .95rem;border-radius:.9rem;font-size:.88rem!important;line-height:1.6!important;color:#fff}
-html body #chatbox #chatlog .msg.bot{background:rgba(255,255,255,.75);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6);border-bottom-left-radius:.2rem;color:#000}
+html body #chatbox #chatlog .msg.bot{background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6);border-bottom-left-radius:.2rem;color:#000}
 html body #chatbox #chatlog .msg.user{background:#1c6dd0;border-bottom-right-radius:.2rem}
 html body #chatbox #chatlog .tour{flex:none}
 html body #chatbox #chatlog .tour a{padding:.5rem .8rem;font-size:.78rem;background:rgba(11,28,51,.6);color:#fff}
