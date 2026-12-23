@@ -15,8 +15,8 @@ html.mc-open #chatbox,html.mc-open #chatbox *{visibility:visible!important}
 html.mc-open body::before{content:'';position:fixed;z-index:499;left:0;right:0;top:0;bottom:-100vh;pointer-events:none;background:linear-gradient(180deg,rgba(11,28,51,0) 60%,rgba(11,28,51,.7) 82%,rgba(11,28,51,.94) 100%) left top/100% 100svh no-repeat,linear-gradient(180deg,rgba(11,28,51,0) calc(var(--mc-photo-top) + 130vw),#0b1c33 calc(var(--mc-photo-top) + 177.8vw)) left top/100% 100svh no-repeat,#0b1c33 url('chat-backdrop-agent.jpg?v=7') left top var(--mc-photo-top)/100% auto no-repeat}
 html body #chatbox>.chathead{display:none!important}
 html body #chatbox>.mc-top{display:block;flex:none;text-align:center;color:#fff;text-shadow:0 1px 8px rgba(11,28,51,.95),0 0 3px rgba(11,28,51,.9)}
-/* the space under the buttons starts the messages at her collarbone */
-.mc-bar{display:flex;justify-content:space-between;margin-bottom:calc(78vw - 48px)}
+/* messages rise as far as her neck and no higher */
+.mc-bar{display:flex;justify-content:space-between;margin-bottom:calc(50vw - 44px)}
 html body #chatbox .mc-bar button{width:auto;margin:0;padding:.35rem 0;border:0;background:none;color:rgba(255,255,255,.75);font:500 .8rem 'DM Sans',sans-serif;cursor:pointer}
 .mc-sub{display:flex;flex:none;align-items:center;justify-content:center;gap:.45rem;margin:.55rem 0 0;font-size:.82rem;font-weight:500;color:#d9f4ef}
 html body #chatbox #chatlog .msg{box-shadow:0 8px 20px rgba(0,0,0,.45),0 2px 5px rgba(0,0,0,.3)}
