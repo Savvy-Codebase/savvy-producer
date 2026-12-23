@@ -29,10 +29,10 @@
   startTitle.textContent='Watch the rocket launch';
   var startWithMusic=document.createElement('button');
   startWithMusic.type='button';
-  startWithMusic.textContent='Play with music';
+  startWithMusic.textContent='Play with sound';
   var startMuted=document.createElement('button');
   startMuted.type='button';
-  startMuted.textContent='Continue without music';
+  startMuted.textContent='Continue without sound';
   startScreen.appendChild(startTitle);
   startScreen.appendChild(startWithMusic);
   startScreen.appendChild(startMuted);
@@ -60,7 +60,7 @@
   var timeout;
   function updateMusic(on){
     musicOn=on;
-    soundToggle.textContent=on?'Music off':'Music on';
+    soundToggle.textContent=on?'Sound off':'Sound on';
     soundToggle.setAttribute('aria-pressed',String(on));
   }
   // Buzz pattern timed to the launch sound: faint rumble, ignition at 3s, a long roar, then it dies away.

@@ -1,0 +1,96 @@
+/* Desktop and tablet: About page in the phone page's style. */
+@media(min-width:701px){
+html body main .d{display:none!important}
+html body main span.m{display:inline}
+html body main .wrap{width:min(1160px,calc(100% - 64px))}
+
+/* Opening */
+html body main>.hero{background:radial-gradient(ellipse at 82% 22%,#155367 0%,transparent 46%),linear-gradient(120deg,#091a30,#0d2944 62%,#0d3a48)}
+html body main>.hero .hero-layout{padding:76px 0 72px}
+html body main>.hero .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+html body main>.hero .eyebrow{font-size:12px}
+html body main>.hero h1{max-width:none;margin:24px 0 0;font-size:clamp(38px,4.3vw,58px);line-height:1.1;letter-spacing:-.045em}
+html body main>.hero .hero-title-sub{display:block;margin-top:10px;color:#75dfca;font-size:.78em;font-weight:300;letter-spacing:-.025em}
+html body main>.hero .hero-copy{max-width:520px;margin:30px 0 0;color:#e3edf2;font-size:clamp(17px,1.55vw,20px);font-weight:300;line-height:1.7;text-wrap:pretty}
+html body main>.hero .profile-panel{position:relative;padding:0 0 34px;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none}
+html body main>.hero .profile-photo{aspect-ratio:4/3;margin:0;border:1px solid #ffffff2e;border-radius:20px;object-position:center top;box-shadow:0 34px 70px #01091580}
+html body main>.hero .profile-top{position:absolute;left:22px;bottom:0;gap:13px;padding:13px 24px 13px 13px;border-radius:16px;background:#fff;box-shadow:0 18px 40px #01091566}
+html body main>.hero .monogram{width:50px;height:50px}
+html body main>.hero .profile-name{color:#0b1c33;font-size:20px}
+html body main>.hero .profile-role{color:#087f78;font-weight:700}
+html body main>.hero .stats.m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
+html body main>.hero .stats.m .stat{position:relative;min-height:0;padding:28px 16px 24px;border:1px solid #ffffff24;border-top:3px solid #10a899;border-radius:16px;background:#ffffff0f;text-align:center}
+html body main>.hero .stats.m .stat strong{font-size:clamp(34px,4vw,52px);line-height:1.1}
+html body main>.hero .stats.m .stat span{margin-top:8px;color:#dbe7ed;font-size:clamp(17px,1.7vw,21px);font-weight:700;letter-spacing:-.02em}
+
+/* Story */
+html body main>.section.bio-section{padding:96px 0;background:#fff}
+html body .bio-section .bio-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto 1fr;grid-template-areas:"head copy" "call copy";column-gap:64px;row-gap:34px;align-items:start;max-width:none}
+html body .bio-section .bio-intro{display:contents}
+html body .bio-section .section-label{grid-area:head;align-self:start;margin:0}
+html body main .section-label{display:flex;align-items:center;font-size:12px;letter-spacing:.15em}
+html body main .section-label::before{content:"";flex:none;width:23px;height:2px;margin-right:10px;border-radius:2px;background:#10a899}
+html body .bio-section h2{grid-area:head;margin:36px 0 0;font-size:clamp(36px,4.3vw,56px);line-height:1.1;letter-spacing:-.045em}
+html body .bio-section h2 span.m{display:block}
+html body .bio-section h2 .bio-h2-sub{display:block;margin-top:10px;font-size:.68em;font-weight:300;letter-spacing:-.02em}
+html body .bio-section .callout{grid-area:call;margin:0;padding:26px 26px;border-left-width:4px;font-size:20px;line-height:1.6}
+html body .bio-section .bio-stats{grid-area:copy;align-self:start;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+html body .bio-section .bio-copy{grid-area:copy;align-self:start;margin-top:178px;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+html body .bio-stats li{position:relative;display:flex;flex-direction:column;align-items:center;padding:30px 8px 26px;border:1px solid #dfe8eb;border-top:3px solid #10a899;border-radius:16px;background:#fff;text-align:center;box-shadow:0 14px 34px #102b4712}
+html body .bio-stats strong{display:flex;align-items:baseline;justify-content:center;gap:3px;color:#0f2a40;font:800 clamp(34px,3.6vw,48px)/1 Manrope,sans-serif;letter-spacing:-.035em;white-space:nowrap}
+html body .bio-stats small{color:#087f78;font-size:.42em;letter-spacing:0}
+html body .bio-stats span{display:block;margin-top:13px;color:#43566b;font-size:clamp(14px,1.4vw,17px);font-weight:700}
+html body .bio-section .bio-short{display:block}
+html body .bio-section .bio-short p{margin:0 0 20px;color:#43566b;font-size:19px;line-height:1.75;text-wrap:pretty}
+html body .bio-section .bio-short p:last-child{margin:0}
+
+/* Ecosystem */
+html body main>.section.soft{padding:96px 0 104px;background:radial-gradient(ellipse at 12% 100%,#155367 0%,transparent 45%),linear-gradient(120deg,#091a30,#0d2944 68%,#0d3a48)}
+html body main .ecosystem-head{max-width:820px;margin:0 auto 52px;text-align:center}
+html body main .ecosystem-head .section-label{justify-content:center;color:#8cebd7}
+html body main .ecosystem-head h2{color:#fff;font-size:clamp(34px,4vw,52px);line-height:1.12;text-wrap:balance}
+html body main .ecosystem-head>p:last-child{max-width:600px;margin:20px auto 0;color:#c8d8e0;font-size:19px;text-wrap:balance}
+html body main .brand-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+html body main .brand-card,html body main .brand-card.voxr{display:flex;flex-direction:column;min-height:270px;padding:28px 24px 24px;border:1px solid #dfe8eb;border-top:3px solid #10a899;border-radius:16px;background:radial-gradient(ellipse at 100% 100%,#c9ede4 0%,transparent 68%),#fff;box-shadow:0 18px 40px #02101c55}
+html body main .brand-card .brand-number,html body main .brand-card.voxr .brand-number{min-height:30px;color:#087f78;font-size:11px;line-height:1.4}
+html body main .brand-card h3,html body main .brand-card.voxr h3{margin:14px 0 10px;color:#0f2a40;font-size:clamp(19px,1.9vw,23px)}
+html body main .brand-card p,html body main .brand-card.voxr p{color:#43566b;font-size:16px;line-height:1.55}
+html body main .brand-card::after{content:"Book a call \2192";margin-top:auto;padding-top:20px;color:#087f78;font:800 14px Manrope,sans-serif}
+
+/* Closing: open on white */
+html body main>.cta{padding:96px 0 100px;background:#fff}
+html body main>.cta .cta-box{display:block;padding:0;border-radius:0;background:none;box-shadow:none;text-align:center}
+html body main>.cta .cta-box h2{margin:0;color:#0b1c33;font-size:clamp(40px,4.6vw,60px)}
+html body main>.cta .cta-box h2::after{content:"";display:block;width:56px;height:3px;margin:22px auto 0;border-radius:2px;background:#10a899}
+html body main>.cta .cta-box p{max-width:520px;margin:22px auto 0;color:#43566b;font-size:19px;line-height:1.65;text-wrap:balance}
+html body main>.cta .cta-actions{justify-content:center;margin-top:32px}
+html body main>.cta .cta-actions .btn{padding:19px 44px;border-radius:12px;font-size:17px}
+
+/* Tiles, photo and company cards open the booking page */
+html body main .m-link{display:block;position:absolute;inset:0;z-index:2;border-radius:inherit}
+html body main>.hero .profile-panel .m-photo{bottom:34px;border-radius:20px}
+html body main>.hero .stats.m .stat,html body main .bio-stats li,html body main .brand-card{transition:transform .2s,box-shadow .2s,background-color .2s}
+html body main>.hero .stats.m .stat:hover{transform:translateY(-4px);background:#ffffff1f}
+html body main .bio-stats li:hover,html body main .brand-card:hover{transform:translateY(-4px)}
+}
+/* Narrower desktop windows and tablets */
+@media(min-width:701px) and (max-width:1000px){
+html body main>.hero .hero-layout{padding:52px 0 56px}
+html body main>.hero .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+html body main>.hero .hero-copy{max-width:640px}
+html body .bio-section .bio-grid{display:flex;flex-direction:column;align-items:stretch;gap:28px}
+html body .bio-section h2{margin:0}
+html body .bio-section .bio-copy{margin:0}
+html body .bio-section .bio-stats,html body .bio-section .bio-copy,html body .bio-section .section-label{align-self:stretch}
+html body main>.hero .profile-panel{width:100%;max-width:640px}
+html body .bio-section .callout{order:1}
+html body main .brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html body main .brand-card,html body main .brand-card.voxr{min-height:230px}
+}
+/* Desktop keeps the problem statement and the fuller company descriptions. */
+@media(min-width:701px){
+html body main>.hero .hero-copy span.d{display:block!important;margin-bottom:16px}
+html body main>.hero .hero-copy{font-size:clamp(16px,1.35vw,18px);line-height:1.65}
+html body main .brand-card p span.d{display:inline!important}
+html body main .brand-card p span.m{display:none}
+}
