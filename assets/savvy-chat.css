@@ -3,7 +3,7 @@
 #chatbox *,#chatchoice *{box-sizing:border-box}
 :where(#chatbox,#chatchoice) button,:where(#chatbox) input{font:inherit}
 :where(#chatbox) .chat-status-dot{width:7px;height:7px;border-radius:50%;background:#56e68c;box-shadow:0 0 0 3px #56e68c28,0 0 10px #56e68caa}
-@media(min-width:701px){#chatbox .mc-top{display:none}}
+@media(min-width:701px){#chatbox .mc-top,#chatbox .mc-sub{display:none}}
 .chatbox{position:fixed;z-index:29;right:24px;top:88px;width:320px;background:#fff;box-shadow:var(--shadow);border-radius:14px;overflow:hidden;display:none;border:1px solid var(--line)}
 .chatbox.show{display:block}
 .chathead{background:var(--navy);color:#fff;padding:15px 17px;font:700 14px Manrope}
