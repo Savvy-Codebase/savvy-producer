@@ -172,4 +172,6 @@ html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_
 html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-caption strong{font-size:20px!important}
 }
 /* Larger event description */
-@media(max-width:700px){html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .hero-copy{font-size:min(22px,5.65vw)!important;line-height:1.65!important}}
+@media(max-width:700px){html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .hero-copy{font-size:min(20px,5.3vw)!important;line-height:1.65!important}}
+/* Results note set apart from the story */
+@media(max-width:700px){html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #past-event .result-note{display:block!important;margin-top:20px!important;padding-top:18px!important;border-top:1px solid #cfdfdd!important;font-size:16px!important;line-height:1.6!important;font-style:italic!important;color:#087f78!important}}
