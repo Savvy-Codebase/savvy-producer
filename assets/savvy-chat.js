@@ -47,7 +47,7 @@ return function(from){launch=from;var open=!box.classList.contains('show');setOp
 if(home){start();return}
 var toggle,loading,desktop=window.matchMedia('(min-width:701px)');
 function load(){return loading||(loading=new Promise(function(done){
-var link=document.createElement('link');link.rel='stylesheet';link.href=root+'assets/savvy-chat.css?v=2';
+var link=document.createElement('link');link.rel='stylesheet';link.href=root+'assets/savvy-chat.css?v=3';
 link.onload=link.onerror=function(){toggle=start();done()};document.head.appendChild(link)}))}
 document.addEventListener('click',function(e){
 var a=e.target.closest&&e.target.closest('a[href*="chat=open"],a[href*="chat=web"]');

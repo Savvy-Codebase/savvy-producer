@@ -77,3 +77,8 @@ html body .booking-shell .intro{min-height:0;padding-bottom:48px}
 html body .intro .call-process ol{max-width:640px}
 html body .booking-shell .booking-card{padding-top:48px}
 }
+/* Two columns: the left panel stays put, only the calendar side scrolls */
+@media(min-width:961px){
+html body .booking-shell .intro{position:sticky;top:0;align-self:start;height:100vh;min-height:0;overflow-y:auto;justify-content:safe center;scrollbar-width:none}
+html body .booking-shell .back-home{position:fixed}
+}

@@ -72,7 +72,7 @@ main{position:relative;flex:1;display:flex;align-items:center;padding:38px 0 48p
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/mobile-booking.css?v=7" media="(max-width:700px)">
 <style>.m{display:none}</style>
-<link rel="stylesheet" href="assets/desktop-booking.css?v=1" media="(min-width:701px)">
+<link rel="stylesheet" href="assets/desktop-booking.css?v=2" media="(min-width:701px)">
 </head>
 <body>
 <main>
@@ -99,6 +99,6 @@ main{position:relative;flex:1;display:flex;align-items:center;padding:38px 0 48p
   form.addEventListener('submit',async event=>{event.preventDefault();errorEl.textContent='';if(!selected)return;const f=form.elements;if(!f.name.value.trim()){errorEl.textContent='Enter your name to continue.';f.name.focus();return}if(!f.email.validity.valid||!f.email.value.trim()){errorEl.textContent='Enter a valid email address.';f.email.focus();return}if(f.phone.value.replace(/\D/g,'').length<10){errorEl.textContent='Enter a phone number with at least 10 digits.';f.phone.focus();return}if(!f.consent.checked){errorEl.textContent='Please confirm that Savvy may contact you about this call.';f.consent.focus();return}submit.disabled=true;submit.textContent='Booking…';try{const response=await fetch('/api/book-slot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({startTime:selected.startTime,lead:{name:f.name.value.trim(),email:f.email.value.trim(),phone:f.phone.value.trim(),consent:true}})});const result=await response.json().catch(()=>({}));if(!response.ok||!result.booked)throw new Error(result.error||'booking_failed');form.hidden=true;stepEl.hidden=true;status.textContent='';successEl.hidden=false;successMsg.textContent='You are booked for '+result.label+'. The Savvy team will talk with you then.';$('progress-details').classList.remove('is-active');$('progress-confirm').classList.add('is-active')}catch(error){errorEl.textContent=error.message==='booking_not_configured'?'Online booking is temporarily unavailable. Please call 1 (502) 806-8612 or email hello@savvyleads.io.':'That time could not be booked. Choose another time or call 1 (502) 806-8612 for help.';submit.disabled=false;submit.innerHTML='Confirm booking <span aria-hidden="true">→</span>'}});
 })();
 </script>
-<script src="assets/savvy-chat.js?v=2" defer></script>
+<script src="assets/savvy-chat.js?v=3" defer></script>
 </body>
 </html>
