@@ -19,7 +19,7 @@
   video.appendChild(source);
 
   var soundtrack=document.createElement('audio');
-  soundtrack.src='test-clips/space-oddity-01m50s-02m00s-test.mp3';
+  soundtrack.src='assets/rocket-launch-ominous.wav';
   soundtrack.preload='auto';
   soundtrack.volume=0.65;
 
