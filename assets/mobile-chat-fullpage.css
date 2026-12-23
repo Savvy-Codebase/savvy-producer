@@ -18,7 +18,7 @@ html body #chatbox .mc-bar button{width:auto;margin:0;padding:.35rem 0;border:0;
 html body #chatbox #chatlog{flex:1;min-height:0!important;margin:0 0 .5rem;padding:0!important;gap:.75rem;background:transparent!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.15) transparent}
 html body #chatbox #chatlog .msg{flex:none;max-width:90%;padding:.7rem .95rem;border-radius:.9rem;font-size:.88rem!important;line-height:1.6!important;color:#fff}
 html body #chatbox #chatlog .msg.bot{background:rgba(16,43,71,.95);border:1px solid rgba(217,244,239,.22);border-bottom-left-radius:.2rem}
-html body #chatbox #chatlog .msg.user{background:#087f78;border-bottom-right-radius:.2rem}
+html body #chatbox #chatlog .msg.user{background:#1c6dd0;border-bottom-right-radius:.2rem}
 html body #chatbox #chatlog .tour{flex:none}
 html body #chatbox #chatlog .tour a{padding:.5rem .8rem;font-size:.78rem;background:rgba(11,28,51,.6);color:#fff}
 .mc-dots{display:flex;gap:4px;padding:.25rem 0}
@@ -30,7 +30,7 @@ html body #chatbox #chatchips button[hidden]{display:none}
 html body #chatbox #chatform{gap:0;align-items:stretch;padding:0;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);border-radius:9px;overflow:hidden}
 html body #chatbox #chatform input{padding:.8rem .5rem .8rem .9rem;border:0;border-radius:0;background:transparent;color:#fff;font-size:1rem!important;outline:none}
 html body #chatbox #chatform input::placeholder{color:rgba(255,255,255,.45)}
-html body #chatbox #chatform button{margin:0;padding:0 1.1rem;border-radius:0;background:#10a899;color:#fff;font-size:.9rem;font-weight:700}
+html body #chatbox #chatform button{margin:0;padding:0 1.1rem;border-radius:0;background:#1c6dd0;color:#fff;font-size:.9rem;font-weight:700}
 html body #chatbox #chatform button:disabled{background:rgba(255,255,255,.08);color:rgba(255,255,255,.3);opacity:1}
 html body #chatbox #chatstatus{min-height:0;padding:.3rem 0 0;background:transparent;color:#ffd9a0;text-align:center}
 html body #chatbox #chatstatus:empty{display:none}
