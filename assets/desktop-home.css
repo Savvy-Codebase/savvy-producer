@@ -33,10 +33,6 @@ html body main>#who-we-work-with .audience-card-copy:is(#_,*):is(#_,*):is(#_,*):
 
 /* What's driving agent performance? */
 html body main #growth-pillars-title .perf-title-light{font-weight:400!important}
-html body main>#growth-pillars .quality-card:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:32px 24px}
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) h3{max-width:none;margin:6px 0 22px;font-size:21px;line-height:1.2}
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{font-size:15px;line-height:1.65}
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .quality-card-link{font-size:14px;line-height:1.4}
 html body main>#growth-pillars .quality-cta p,html body main>#growth-pillars .quality-cta .btn{font-size:16px}
 
 /* Move the Needle */
@@ -144,8 +140,6 @@ html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-handle{font-size:
 
 /* Fit and finish */
 html body main>#agent-reviews .review-quote:is(#_,*):is(#_,*):is(#_,*):is(#_,*){height:225px}
-html body main>#growth-pillars .quality-card:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding-left:20px;padding-right:20px}
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .quality-card-link{font-size:13px;letter-spacing:-.01em}
 html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-handle{font-size:11px!important}
 @media(min-width:1001px){html body main>#growth-investment .gauge-art:is(#_,*):is(#_,*):is(#_,*):is(#_,*){width:118%;max-width:none}}
 @media(min-width:701px) and (max-width:1100px){html body main>#growth-pillars .quality-grid:is(#_,*):is(#_,*):is(#_,*):is(#_,*){grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -164,10 +158,7 @@ html body main>#growth-pillars .quality-heading:is(#_,*):is(#_,*):is(#_,*):is(#_
 html body main #growth-pillars-title .perf-sub-short br{display:none}
 html body main #growth-pillars-title .perf-sub-short .perf-title-light{display:inline!important;margin-left:.25em}
 /* Card paragraphs: one size and rhythm across both card sets; performance links share a baseline */
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) p,html body main>#who-we-work-with .audience-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{font-size:14px!important;line-height:1.7!important;font-weight:400!important;hyphens:manual;text-wrap:pretty}
-html body main>#growth-pillars .quality-card:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:flex;flex-direction:column;align-items:stretch}
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:flex;flex-direction:column;flex:1}
-html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .quality-card-link{margin-top:auto;padding-top:14px;min-height:54px;align-items:flex-end}
+html body main>#who-we-work-with .audience-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{font-size:14px!important;line-height:1.7!important;font-weight:400!important;hyphens:manual;text-wrap:pretty}
 html body main>#about-preview .about-preview-grid p:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:18px!important;line-height:1.6!important;font-weight:300!important}
 /* Move the Needle paragraph stays at regular weight now that DM Sans 300 is loaded */
 html body main>#growth-investment p:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-weight:400!important}

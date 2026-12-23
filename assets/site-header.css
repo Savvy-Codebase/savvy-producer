@@ -19,3 +19,27 @@
 @media(max-width:700px){.site-header .site-nav{height:66px;gap:8px}.site-header .brand-logo-mark{width:44px;height:42px}.site-header .brand-wordmark{font-size:22px}.site-header .chat-launch.header-chat{padding:8px 10px;gap:6px}.site-header .chat-label strong{font-size:11px}}
 @media(max-width:390px){.site-header .brand-wordmark{font-size:19px}.site-header .brand-logo-mark{width:40px;height:38px}.site-header .chat-launch.header-chat{padding:7px 8px}}
 @media(prefers-reduced-motion:reduce){.site-header .chat-launch.header-chat{animation:none}}
+
+/* Site header: a "Live Chat & Menu" button in the chat button's colors replaces the hamburger on phones.
+   The text is drawn here because the menu scripts overwrite the button's own text. */
+.site-header .links .menu-chat{display:none}
+@media(max-width:700px){
+  html body .site-header .chat-launch.header-chat{display:none}
+  html body .site-header .site-nav{height:74px}
+  html body .site-header .menu{position:relative;display:block;flex:none;margin-left:auto;min-height:54px;padding:8px 30px 8px 16px;border:2px solid #8de9df;border-radius:16px;background:linear-gradient(135deg,#176477,#091b32);box-shadow:0 8px 18px #04192940;color:#fff;font-size:0;line-height:1.15;text-align:center}
+  html body .site-header .menu::before{content:"Live Chat\A& Menu";white-space:pre;font:800 16px/1.15 'DM Sans',sans-serif}
+  html body .site-header .menu[aria-expanded="true"]::before{content:"Close \00D7"}
+  html body .site-header .menu::after{content:"";position:absolute;top:8px;right:9px;width:10px;height:10px;border-radius:50%;background:#72ffa3;box-shadow:0 0 0 2px #0b3244,0 0 10px #56e68c}
+  html body .site-header .links.is-open{gap:4px;padding:12px 18px 18px;font-size:18px}
+  html body .site-header .links.is-open a{width:100%;padding:11px 4px}
+  html body .site-header .links.is-open .menu-chat{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:6px;padding:15px;border-radius:14px;background:linear-gradient(135deg,#176477,#091b32);color:#fff;font-weight:800}
+  html body .site-header .menu-chat i{width:10px;height:10px;border-radius:50%;background:#72ffa3;box-shadow:0 0 10px #56e68c}
+}
+@media(max-width:360px){
+  html body .site-header .site-nav{width:calc(100% - 20px);gap:6px}
+  html body .site-header .brand{gap:5px}
+  html body .site-header .brand-logo-mark{width:28px;height:28px}
+  html body .site-header .brand .brand-wordmark{font-size:16px}
+  html body .site-header .menu{padding:7px 24px 7px 11px}
+  html body .site-header .menu::before{font-size:14px}
+}
