@@ -9,7 +9,7 @@ var holder=document.createElement('div');holder.innerHTML=MARKUP;
 holder.querySelector('.mc-logo img').src=root+'assets/savvy-footer-logo.png';
 while(holder.firstChild)document.body.appendChild(holder.firstChild)}
 var launch=document.getElementById('chatlaunch')||document.createElement('button'),box=document.getElementById('chatbox'),log=document.getElementById('chatlog'),form=document.getElementById('chatform'),input=document.getElementById('chatinput'),status=document.getElementById('chatstatus'),chips=document.getElementById('chatchips'),send=form.querySelector('button'),
-convo=[],greeted=false,leadSaved=false,GREETING='Hi, I’m Savvy. I can help you think through your agency’s next stage of growth and book a call with our team. What are you working toward?';
+convo=[],greeted=false,leadSaved=false,GREETING='Hi, thanks for joining the chat. How can I help?';
 var phone=window.matchMedia('(max-width:700px)'),KEY='savvy_chat_v1';
 function save(){if(!phone.matches)return;try{localStorage.setItem(KEY,JSON.stringify({convo:convo,leadSaved:leadSaved}))}catch(e){}}
 function hideStarters(){chips.querySelectorAll('button:not([data-keep])').forEach(function(c){c.hidden=true})}
@@ -47,7 +47,7 @@ return function(from){launch=from;var open=!box.classList.contains('show');setOp
 if(home){start();return}
 var toggle,loading,desktop=window.matchMedia('(min-width:701px)');
 function load(){return loading||(loading=new Promise(function(done){
-var link=document.createElement('link');link.rel='stylesheet';link.href=root+'assets/savvy-chat.css?v=3';
+var link=document.createElement('link');link.rel='stylesheet';link.href=root+'assets/savvy-chat.css?v=4';
 link.onload=link.onerror=function(){toggle=start();done()};document.head.appendChild(link)}))}
 document.addEventListener('click',function(e){
 var a=e.target.closest&&e.target.closest('a[href*="chat=open"],a[href*="chat=web"]');

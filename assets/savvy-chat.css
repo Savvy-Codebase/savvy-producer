@@ -29,8 +29,8 @@
   html body #chatbox.chatbox{--h:min(780px,100vh - 100px);--ph:max(362px,var(--h) * 1.25 - 235px);height:var(--h);max-height:none;border:0;background:linear-gradient(180deg,rgba(11,28,51,0) 60%,rgba(11,28,51,.7) 82%,rgba(11,28,51,.94) 100%),linear-gradient(180deg,#0b1c33,rgba(11,28,51,0) 16%) center bottom/var(--ph) var(--ph) no-repeat,#0b1c33 url('chat-backdrop-agent-wide.jpg?v=4') center bottom/var(--ph) var(--ph) no-repeat}
   html body #chatbox>.chathead{background:rgba(11,28,51,.6);color:#fff}
   html body #chatbox #chatlog{min-height:0;background:transparent}
-  html body #chatbox #chatlog .msg{flex:none;font-size:13px;line-height:1.55}
-  html body #chatbox #chatlog .msg.bot{background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6);color:#000}
+  html body #chatbox #chatlog .msg{flex:none;font-size:16px;line-height:1.55}
+  html body #chatbox #chatlog .msg.bot{background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6);color:#000}
   html body #chatbox #chatlog .msg.user{background:#1c6dd0;color:#fff}
   html body #chatbox #chatlog .tour a{background:rgba(11,28,51,.6);color:#fff}
   html body #chatbox #chatchips{background:transparent;gap:6px;padding:0 12px 8px}
