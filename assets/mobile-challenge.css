@@ -155,3 +155,21 @@ html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is
 }
 /* No strip above the header on phones */
 @media(max-width:700px){html body .topline{display:none!important}}
+/* Eyebrow-to-title gap matches the home page hero */
+@media(max-width:700px){
+html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .eyebrow{margin-bottom:34px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #how-title{margin-top:34px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #result-title{margin-top:35px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #format-title{margin-top:34px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #cta-title{margin-top:33px!important}
+}
+/* Readable event descriptions under the video */
+@media(max-width:700px){
+html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .previous-event{justify-self:stretch!important;width:auto!important;max-width:none!important;margin-left:0!important;margin-right:0!important;display:flex!important;align-items:center!important;gap:16px!important;padding:18px 24px 18px 18px!important}
+html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .previous-event strong{font-size:36px!important;line-height:1!important}
+html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .previous-event small{display:block!important;font-size:16px!important;line-height:1.5!important;margin-top:6px!important;max-width:none!important}
+html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-caption span{font-size:14px!important}
+html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-caption strong{font-size:20px!important}
+}
+/* Larger event description */
+@media(max-width:700px){html body main .hero:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .hero-copy{font-size:min(22px,5.65vw)!important;line-height:1.65!important}}
