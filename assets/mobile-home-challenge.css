@@ -50,3 +50,16 @@ html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,
 html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-wrap{margin-top:40px!important;padding-bottom:96px!important}
 html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-copy>p{margin-top:36px!important;line-height:1.7!important}
 html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-actions{margin-top:36px!important;gap:18px!important}
+/* Home challenge slide: text left-aligned. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-slide-grid,html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2,html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-copy>p{text-align:left!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .eyebrow,html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{justify-self:start!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{transform-origin:left center!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2 .title-money{margin-left:0!important}
+/* Home challenge slide: title block indented, description removed. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .eyebrow,html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{margin-left:14px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-copy>p{display:none!important}
+/* Home challenge slide: even vertical rhythm without the description. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:42px 0 54px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .eyebrow{margin-bottom:20px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-wrap{margin-top:32px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-actions{margin-top:30px!important;gap:14px!important}
