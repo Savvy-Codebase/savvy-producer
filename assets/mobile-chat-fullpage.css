@@ -17,12 +17,12 @@ html body #chatbox .mc-bar button{width:auto;margin:0;padding:.35rem 0;border:0;
 .mc-sub i{width:.4rem;height:.4rem;border-radius:50%;background:#22c55e;animation:mc-live 2s ease-in-out infinite}
 html body #chatbox #chatlog{flex:1;min-height:0!important;margin:0 0 .5rem;padding:0!important;gap:.75rem;background:transparent!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.15) transparent}
 html body #chatbox #chatlog .msg{flex:none;max-width:90%;padding:.7rem .95rem;border-radius:.9rem;font-size:.88rem!important;line-height:1.6!important;color:#fff}
-html body #chatbox #chatlog .msg.bot{background:rgba(16,43,71,.95);border:1px solid rgba(217,244,239,.22);border-bottom-left-radius:.2rem}
+html body #chatbox #chatlog .msg.bot{background:rgba(255,255,255,.75);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6);border-bottom-left-radius:.2rem;color:#000}
 html body #chatbox #chatlog .msg.user{background:#1c6dd0;border-bottom-right-radius:.2rem}
 html body #chatbox #chatlog .tour{flex:none}
 html body #chatbox #chatlog .tour a{padding:.5rem .8rem;font-size:.78rem;background:rgba(11,28,51,.6);color:#fff}
 .mc-dots{display:flex;gap:4px;padding:.25rem 0}
-.mc-dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);animation:mc-dot 1.2s infinite}
+.mc-dots i{width:6px;height:6px;border-radius:50%;background:rgba(0,0,0,.55);animation:mc-dot 1.2s infinite}
 .mc-dots i:nth-child(2){animation-delay:.2s}.mc-dots i:nth-child(3){animation-delay:.4s}
 html body #chatbox #chatchips{padding:0 0 .6rem;gap:.45rem;background:transparent}
 html body #chatbox #chatchips button{margin:0;padding:.45rem .75rem;font-size:.78rem;background:rgba(11,28,51,.55);border-color:rgba(16,168,153,.85);color:#fff}
