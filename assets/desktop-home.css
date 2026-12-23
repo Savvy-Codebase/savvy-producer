@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+/* Desktop and tablet home page: the same copy, order and type system as the phone layout. */
+
+/* Phone copy on every width */
+html body #agent-reviews .desktop-review-copy,html body #who-we-work-with .fit-title-desktop,html body #who-we-work-with .fit-title-extra,html body #who-we-work-with .cta-full,html body #growth-pillars .perf-sub-full,html body #about-preview .perf-sub-full{display:none!important}
+html body #agent-reviews .mobile-review-copy,html body #who-we-work-with .fit-title-mobile,html body #who-we-work-with .fit-sub-mobile,html body #who-we-work-with .cta-short,html body #growth-pillars .perf-sub-short,html body #about-preview .perf-sub-short{display:inline!important}
+
+/* One heading system: eyebrow, title, subheading, all left aligned */
+html body main>section:not(.hero):not(#contact):is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:88px 0!important}
+html body main>section .wrap .eyebrow:is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:flex!important;align-items:center;justify-content:flex-start;width:fit-content!important;margin:0 0 22px!important;transform:none!important;font-size:12px!important;font-weight:800;letter-spacing:.15em;line-height:1.3;text-transform:uppercase;gap:0}
+html body main>section .wrap .eyebrow:is(#_,*):is(#_,*):is(#_,*):is(#_,*):before{content:""!important;display:inline-block!important;position:static!important;width:26px!important;height:2px!important;margin:0 11px 0 0!important;border:0!important;background:#10a899!important;box-shadow:none;transform:none!important;opacity:1!important}
+html body main #reviews-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main #audience-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main #growth-pillars-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main #expect-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main #about-preview-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main #social-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*){max-width:none;margin:0 0 20px!important;padding:0!important;font-size:clamp(34px,3.7vw,54px)!important;line-height:1.12!important;letter-spacing:-.035em!important;text-align:left!important;white-space:normal}
+html body main>#who-we-work-with .audience-head,html body main>#growth-pillars .quality-heading:is(#_,*):is(#_,*):is(#_,*):is(#_,*){max-width:none;margin:0 0 44px!important;padding:0!important;text-align:left!important}
+html body main>#who-we-work-with .audience-head>p,html body main>#growth-pillars .quality-heading>p:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main>#what-to-expect .sectionhead>p:is(#_,*):is(#_,*):is(#_,*):is(#_,*){max-width:640px!important;margin:0!important;padding:0!important;font-size:18px!important;line-height:1.6!important;font-weight:500!important;text-align:left!important;text-wrap:pretty}
+
+/* Agent quotes */
+html body main>#agent-reviews.review-section:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:56px 0!important}
+html body #agent-reviews .review-head:is(#_,*):is(#_,*):is(#_,*):is(#_,*){position:static;top:0;margin:0}
+html body #agent-reviews .review-head>p{display:none!important}
+html body #agent-reviews #reviews-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-weight:400!important;-webkit-text-stroke:0;margin:0!important}
+html body main>#agent-reviews .review-carousel:is(#_,*):is(#_,*):is(#_,*):is(#_,*){max-width:560px;background:rgba(255,255,255,.6);border-color:#ffffffcc;box-shadow:0 18px 40px #102b4724}
+html body main>#agent-reviews .review-quote:is(#_,*):is(#_,*):is(#_,*):is(#_,*){height:270px}
+html body #agent-reviews .review-quote blockquote{font-size:25px;font-weight:400;line-height:1.4}
+html body #agent-reviews .review-by{flex-direction:column;gap:10px;font-size:15px}
+
+/* Are we a good fit? */
+html body main>#who-we-work-with .audience-title-row h3:is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:25px}
+html body main>#who-we-work-with .audience-goal:is(#_,*):is(#_,*):is(#_,*):is(#_,*) strong{font-size:32px}
+html body main>#who-we-work-with .audience-goal:is(#_,*):is(#_,*):is(#_,*):is(#_,*)>span:last-child{font-size:11px}
+html body main>#who-we-work-with .audience-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{font-size:16px!important;line-height:1.65!important}
+html body main>#who-we-work-with .audience-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) a{align-self:flex-end;margin-top:auto;font-size:15px!important;text-align:right}
+
+/* What's driving agent performance? */
+html body main #growth-pillars-title .perf-title-light{font-weight:400!important}
+html body main>#growth-pillars .quality-card:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:32px 24px}
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) h3{max-width:none;margin:6px 0 22px;font-size:21px;line-height:1.2}
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{font-size:15px;line-height:1.65}
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .quality-card-link{font-size:14px;line-height:1.4}
+html body main>#growth-pillars .quality-cta p,html body main>#growth-pillars .quality-cta .btn{font-size:16px}
+
+/* Move the Needle */
+html body main>#growth-investment .investment-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:0;transform:none}
+html body main>#growth-investment .investment-copy h2:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:0 0 24px!important;font-size:clamp(36px,4.6vw,64px)!important;font-style:italic;line-height:1.1;letter-spacing:-.025em}
+html body main>#growth-investment .investment-copy h2 .investment-title-light{display:none}
+html body main>#growth-investment .investment-copy>p:is(#_,*):is(#_,*):is(#_,*):is(#_,*){max-width:480px;font-size:19px;line-height:1.7;font-weight:300;color:#e2edf2}
+html body main>#growth-investment .investment-copy>p br{display:none}
+html body main>#growth-investment .investment-gauge:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:0;padding:0}
+html body main>#growth-investment .gauge-art:is(#_,*):is(#_,*):is(#_,*):is(#_,*){transform:none;margin:0}
+html body main>#growth-investment .gauge-action-row:is(#_,*):is(#_,*):is(#_,*):is(#_,*){flex-direction:column;gap:26px;margin:14px 0 36px;transform:translateX(-.6%)}
+html body main>#growth-investment .gauge-price:is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:32px}
+html body main>#growth-investment .gauge-cta:is(#_,*):is(#_,*):is(#_,*):is(#_,*){width:104px;height:104px}
+html body main>#growth-investment .gauge-cta:is(#_,*):is(#_,*):is(#_,*):is(#_,*) strong{font-size:16px}
+#growth-investment .gauge-streaks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+/* From phone call to action plan */
+html body main>#what-to-expect .sectionhead:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:0!important;margin:0!important}
+html body main #what-to-expect #expect-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*){-webkit-text-stroke:.8px currentColor}
+html body main #what-to-expect #expect-title .expect-title-accent{font-weight:400!important;-webkit-text-stroke:0}
+html body main>#what-to-expect .step h3:is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:22px!important}
+html body main>#what-to-expect .step p:is(#_,*):is(#_,*):is(#_,*):is(#_,*){max-width:560px;font-size:16px!important;line-height:1.6!important}
+html body main>#what-to-expect .expect-steps:is(#_,*):is(#_,*):is(#_,*):is(#_,*):before{display:none!important}
+html body main>#what-to-expect .stepno:is(#_,*):is(#_,*):is(#_,*):is(#_,*){align-self:start}
+html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):after{content:""!important;display:block!important;position:absolute!important;left:22px!important;right:auto!important;top:64px!important;bottom:-18px!important;width:2px!important;height:auto!important;transform:none!important;clip-path:none!important;background:#108d8490!important}
+html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*){position:relative}
+html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):last-child:after{bottom:-24px!important}
+html body main>#what-to-expect .expect-cta:is(#_,*):is(#_,*):is(#_,*):is(#_,*){position:relative;z-index:3}
+html body main>#what-to-expect .expect-cta .btn:is(#_,*):is(#_,*):is(#_,*):is(#_,*){min-height:56px;padding-left:32px;padding-right:32px;font-size:17px}
+html body main>#what-to-expect .expect-cta .btn:before{display:none!important}
+
+/* Built by a Producer */
+html body main>#about-preview .about-preview-grid:is(#_,*):is(#_,*):is(#_,*):is(#_,*){align-items:center}
+html body main>#about-preview .about-preview-title-sub{display:block;margin-top:6px;font-size:.81em;white-space:normal}
+html body main>#about-preview .about-preview-copy p:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main>#about-preview .about-preview-copy p:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .ap-lead{max-width:540px;font-size:19px!important;font-weight:300!important;line-height:1.7!important}
+html body main>#about-preview .about-preview-copy p:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:0!important}
+html body main>#about-preview .ap-note,html body main>#about-preview .about-companies:is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:none!important}
+html body main>#about-preview .about-preview-actions:is(#_,*):is(#_,*):is(#_,*):is(#_,*){gap:16px;margin-top:36px}
+html body main>#about-preview .about-preview-actions .btn:is(#_,*):is(#_,*):is(#_,*):is(#_,*){min-height:56px;font-size:16px!important}
+html body main>#about-preview .about-preview-caption:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding-top:18px}
+html body main>#about-preview .about-monogram:is(#_,*):is(#_,*):is(#_,*):is(#_,*){flex:none;width:52px!important;height:52px!important;font-size:19px!important}
+html body main>#about-preview .ap-who:is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:flex!important;flex-direction:column;gap:3px}
+html body main>#about-preview .ap-who strong:is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:22px!important}
+html body main>#about-preview .ap-who small:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:0!important;font-size:12px!important;text-align:left}
+html body main>#about-preview .about-preview-stats:is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 0;padding:0;border:0}
+html body main>#about-preview .about-preview-stats span:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:16px 6px;border:1px solid #ffffff24;border-top:3px solid #10a899;border-radius:12px;background:#ffffff12;text-align:center}
+html body main>#about-preview .about-preview-stats strong:is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:26px!important;line-height:1.2}
+html body main>#about-preview .about-preview-stats small:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin-top:8px;font-size:16px!important;font-weight:700;line-height:1.35}
+html body #about-preview .about-preview-card img,html body #about-preview .about-preview-caption,html body #about-preview .about-preview-stats>span{cursor:pointer}
+
+/* Call or chat: plain white and static */
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:88px 0!important;background:#fff!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*):before,html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*):after{display:none!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .eyebrow,html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .eyebrow:before,html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .contact-phone{animation:none!important;text-shadow:none!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-box{display:flex;flex-direction:column;align-items:center;gap:0;padding:0;border:0;border-radius:0;background:none!important;box-shadow:none!important;text-align:center}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-box>div:first-child{display:flex;flex-direction:column;align-items:center}
+html body main>#contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .wrap .eyebrow{margin:0 0 20px!important;color:#087f78!important}
+html body main>#contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .wrap .eyebrow:before{display:none!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{margin:0 0 18px!important;padding:0!important;font-size:clamp(34px,3.7vw,54px)!important;line-height:1.12;letter-spacing:-.04em;color:#102b47!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{margin:0!important;font-size:18px!important;line-height:1.6;color:#586d7d!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .contact-phone,html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-actions .btn{display:flex!important;align-items:center;justify-content:center;gap:11px;box-sizing:border-box;width:320px!important;min-height:60px;margin:0!important;padding:0 18px!important;border-radius:14px!important;font:800 18px/1.2 Manrope,sans-serif!important;letter-spacing:0}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .contact-phone{margin-top:32px!important;color:#fff!important;background:#087f78}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .contact-phone:before{content:"Call";margin-right:-5px}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .contact-phone:after,html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-actions .btn:before{content:"";order:-1;flex:none;width:20px;height:20px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z'/%3E%3C/svg%3E") center/contain no-repeat}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-actions{display:flex;justify-content:center;margin-top:14px}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-actions .btn{color:#102b47!important;background:#fff!important;border:1.5px solid #102b4740!important;box-shadow:none!important;animation:none!important}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-actions .btn:before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l2-5.2a8.4 8.4 0 1 1 16-4.3z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l2-5.2a8.4 8.4 0 1 1 16-4.3z'/%3E%3C/svg%3E")}
+html body #contact:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .cta-actions .btn span{display:none}
+
+/* Stay connected */
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-heading{display:block;margin-bottom:36px}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-heading p{max-width:640px;margin:0!important;font-size:18px!important;font-weight:500;line-height:1.6!important;color:#586d7d}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2 .social-mark{display:inline-flex;align-items:baseline;font-family:Manrope,sans-serif;color:#071b3a!important}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2 .social-mark span{font-weight:800!important;letter-spacing:-.055em!important;color:#071b3a!important}
+html body #socials h2 .social-mark em{display:none!important}
+html body #socials .social-nobreak{white-space:nowrap}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-card{min-height:74px}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-label{font-size:15px!important}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-handle{font-size:12px!important;overflow-wrap:anywhere}
+
+/* A pulse runs from 01 through the timeline to the booking button */
+@media(prefers-reduced-motion:no-preference){
+  @keyframes d-step-pulse{0%,24%,100%{scale:1;outline:0 solid rgba(20,216,189,0);outline-offset:5px}3%{outline:4px solid rgba(20,216,189,.85);outline-offset:5px}10%{scale:1.18}21%{outline:4px solid rgba(20,216,189,0);outline-offset:15px}}
+  @property --d-run{syntax:'<length-percentage>';inherits:false;initial-value:-48px}
+  @keyframes d-line-run{0%{--d-run:-48px}15%,100%{--d-run:calc(100% + 48px)}}
+  @keyframes d-cta-pulse{0%,20%,100%{scale:1;outline:0 solid rgba(16,168,153,0);outline-offset:0}3%{outline:4px solid rgba(20,216,189,.8);outline-offset:0}8%{scale:1.07}18%{outline:4px solid rgba(20,216,189,0);outline-offset:14px}}
+  html body main>#what-to-expect .step .stepno:is(#_,*):is(#_,*):is(#_,*):is(#_,*){animation:d-step-pulse 5s ease-out infinite both!important}
+  html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):after{width:3px!important;background:linear-gradient(transparent,#2ff5d8 50%,transparent) no-repeat 0 var(--d-run)/100% 48px,#108d848c!important;animation:d-line-run 5s linear infinite both!important}
+  html body main>#what-to-expect .step:nth-child(2) .stepno:is(#_,*):is(#_,*):is(#_,*):is(#_,*){animation-delay:1s!important}
+  html body main>#what-to-expect .step:nth-child(3) .stepno:is(#_,*):is(#_,*):is(#_,*):is(#_,*){animation-delay:2s!important}
+  html body main>#what-to-expect .step:nth-child(4) .stepno:is(#_,*):is(#_,*):is(#_,*):is(#_,*){animation-delay:3s!important}
+  html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):nth-child(1):after{animation-delay:.25s!important}
+  html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):nth-child(2):after{animation-delay:1.25s!important}
+  html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):nth-child(3):after{animation-delay:2.25s!important}
+  html body main>#what-to-expect .step:is(#_,*):is(#_,*):is(#_,*):is(#_,*):nth-child(4):after{animation-delay:3.25s!important}
+  html body main>#what-to-expect .expect-cta .btn:is(#_,*):is(#_,*):is(#_,*):is(#_,*){animation:d-cta-pulse 5s ease-out 4.25s infinite both!important}
+}
+
+/* Narrower screens */
+@media(max-width:850px){
+  html body main>section:not(.hero):not(#contact):is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding:68px 0!important}
+  html body main>#what-to-expect .sectionhead:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin-bottom:28px!important}
+  html body main>#growth-investment .investment-copy h2:is(#_,*):is(#_,*):is(#_,*):is(#_,*){white-space:normal}
+}
+
+/* Fit and finish */
+html body main>#agent-reviews .review-quote:is(#_,*):is(#_,*):is(#_,*):is(#_,*){height:225px}
+html body main>#growth-pillars .quality-card:is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding-left:20px;padding-right:20px}
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .quality-card-link{font-size:13px;letter-spacing:-.01em}
+html body #socials:is(#_,*):is(#_,*):is(#_,*):is(#_,*) .social-handle{font-size:11px!important}
+@media(min-width:1001px){html body main>#growth-investment .gauge-art:is(#_,*):is(#_,*):is(#_,*):is(#_,*){width:118%;max-width:none}}
+@media(min-width:701px) and (max-width:1100px){html body main>#growth-pillars .quality-grid:is(#_,*):is(#_,*):is(#_,*):is(#_,*){grid-template-columns:repeat(2,minmax(0,1fr))}}
+html body main>.hero-ribbon-shell .hero .proofline:is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:none!important}
+/* Hero rhythm: eyebrow, headline, paragraph and buttons spaced evenly, block centred */
+html body main>.hero-ribbon-shell .hero .hero-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:16px 0 0!important}
+html body main>.hero-ribbon-shell .hero .hero-grid p:is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:28px 0 34px!important}
+/* "Are we a good fit?" heading block centred */
+html body main>#who-we-work-with .audience-head:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main>#who-we-work-with .audience-head:is(#_,*):is(#_,*):is(#_,*):is(#_,*)>*,html body main #audience-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){text-align:center!important}
+html body main>#who-we-work-with .audience-head:is(#_,*):is(#_,*):is(#_,*):is(#_,*)>*{margin-left:auto!important;margin-right:auto!important}
+/* "What's Driving Agent Performance?" heading block centred */
+html body main>#growth-pillars .quality-heading:is(#_,*):is(#_,*):is(#_,*):is(#_,*),html body main>#growth-pillars .quality-heading:is(#_,*):is(#_,*):is(#_,*):is(#_,*)>*,html body main #growth-pillars-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){text-align:center!important}
+html body main>#growth-pillars .quality-heading:is(#_,*):is(#_,*):is(#_,*):is(#_,*)>*{margin-left:auto!important;margin-right:auto!important}
+html body main>#growth-pillars .quality-heading:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*)>p{margin-left:auto!important;margin-right:auto!important;text-align:center!important}
+/* Performance headline on one line */
+html body main #growth-pillars-title .perf-sub-short br{display:none}
+html body main #growth-pillars-title .perf-sub-short .perf-title-light{display:inline!important;margin-left:.25em}
+/* Card paragraphs: one size and rhythm across both card sets; performance links share a baseline */
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) p,html body main>#who-we-work-with .audience-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) p{font-size:14px!important;line-height:1.7!important;font-weight:400!important;hyphens:manual;text-wrap:pretty}
+html body main>#growth-pillars .quality-card:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:flex;flex-direction:column;align-items:stretch}
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){display:flex;flex-direction:column;flex:1}
+html body main>#growth-pillars .quality-card-copy:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .quality-card-link{margin-top:auto;padding-top:14px;min-height:54px;align-items:flex-end}
+html body main>#about-preview .about-preview-grid p:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-size:18px!important;line-height:1.6!important;font-weight:300!important}
+/* Move the Needle paragraph stays at regular weight now that DM Sans 300 is loaded */
+html body main>#growth-investment p:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-weight:400!important}
+/* Move the Needle: shorter slide, even rhythm. The gauge SVG has empty space under the arc, so the price row is pulled up into it */
+html body main>#growth-investment:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){padding-top:88px!important;padding-bottom:64px!important;min-height:0!important}
+html body main>#growth-investment .gauge-art:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){translate:none;margin:0}
+html body main>#growth-investment .gauge-action-row:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:-44px 0 0;gap:34px}
+html body main>#growth-investment .investment-bottom-line:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin-top:52px}
+@media(min-width:1001px){html body main>#growth-investment .gauge-art:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){width:108%}}
+/* About text column: more air between eyebrow, title, paragraph and buttons */
+html body main>#about-preview .about-preview-copy>.eyebrow:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:0 0 30px!important}
+html body main>#about-preview .about-preview-copy>h2:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin:0 0 32px!important}
+html body main>#about-preview .about-preview-copy>.about-preview-actions:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin-top:48px!important}
+
+/* Eyebrows: one style everywhere. Light sections use the dark teal, dark sections the mint. */
+html body main .eyebrow:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){font-family:'DM Sans',sans-serif!important;font-size:12px!important;font-weight:800!important;letter-spacing:1.8px!important;line-height:1.3!important;gap:0!important;margin-bottom:22px!important;color:#087f78!important}
+html body main .eyebrow:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):before{content:""!important;display:inline-block!important;width:26px!important;height:2px!important;margin:0 11px 0 0!important;background:#10a899!important}
+html body main :is(.hero,#who-we-work-with,#growth-investment,#about-preview,#savvy-challenge-slide,.savvy-challenge-slide) .eyebrow:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){color:#8cebd7!important}
+html body main .hero .hero-title:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){margin-top:0!important}
+
+/* Home challenge slide: same fight-poster elements as the Challenge page. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){position:relative;background:linear-gradient(120deg,#091a30 0%,#0d2944 68%,#0d3a48 100%)!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):before{content:""!important;display:block!important;position:absolute!important;left:0;right:0;top:0;width:auto!important;height:9px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:repeating-linear-gradient(115deg,#2ff0cf 0 14px,transparent 14px 28px)!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{margin:0!important;font-family:'Bebas Neue',Impact,sans-serif!important;font-size:clamp(46px,5vw,72px)!important;font-weight:400!important;line-height:1.05!important;letter-spacing:.03em!important;text-transform:uppercase;color:#fff!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .title-mobile{display:none!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .title-desktop{display:block!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .title-money{display:block;width:fit-content;margin:8px 0 10px;padding:4px 54px 0 14px;border-left:12px solid #2ff0cf;background:#04101f;clip-path:polygon(0 0,100% 0,92% 100%,0 100%);font-size:2.1em;line-height:1.05;color:#2ff0cf}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .title-last{display:inline-block;padding-bottom:14px;transform:skewX(-10deg);background:repeating-linear-gradient(115deg,#2ff0cf 0 10px,transparent 10px 20px) bottom/100% 9px no-repeat}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn{border-radius:0!important;box-shadow:none!important;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);min-height:52px;padding:0 34px 0 24px!important;font-family:'Bebas Neue',Impact,sans-serif!important;font-size:21px!important;font-weight:400!important;letter-spacing:.06em;text-transform:uppercase}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn.light{clip-path:none;padding:0 24px!important;border:2px solid #ffffff70!important;background:transparent!important;color:#fff!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-orbit{display:none!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-frame{border:0!important;border-left:12px solid #2ff0cf!important;border-radius:0!important;background:#04101f!important;box-shadow:16px 16px 0 #04101f99!important;backdrop-filter:none!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-frame iframe{border-radius:0!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-caption strong{font:400 18px 'Bebas Neue',Impact,sans-serif!important;letter-spacing:.08em;color:#2ff0cf!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-caption span{font-size:12px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result{max-width:260px;border:0!important;border-left:8px solid #2ff0cf!important;border-radius:0!important;background:#04101f!important;color:#fff!important;box-shadow:none!important;clip-path:polygon(0 0,100% 0,94% 100%,0 100%);padding-right:28px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result-mark{border-radius:0!important;background:#2ff0cf!important;color:#04101f!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result strong{font:400 34px/1 'Bebas Neue',Impact,sans-serif!important;letter-spacing:.03em;color:#2ff0cf!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result small{font-size:12px!important;line-height:1.4;color:#c7d6e0!important}
+@media(max-width:1220px){html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result{right:0!important}}
+@media(max-width:1100px){html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn,html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn.light{padding:0 22px 0 16px!important;font-size:18px!important}}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-copy>p{margin-top:24px!important}
+
+/* Home challenge slide: compact, with the buttons under the video. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*){min-height:0!important;padding:52px 0 48px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-slide-grid{min-height:0!important;align-items:start!important;gap:48px}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{font-size:clamp(34px,3.7vw,52px)!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .title-money{margin:6px 0 8px;padding:3px 38px 0 12px;border-left-width:9px;font-size:2em}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .title-last{padding-bottom:11px;background-size:100% 7px}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-copy>p{max-width:500px;margin:18px 0 0!important;font-size:15px!important;line-height:1.65!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-trust{margin-top:18px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-media{align-self:start;padding-top:12px;min-width:0}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-wrap{min-height:0!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-frame{width:min(470px,100%)!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-actions{justify-content:center;margin:36px 0 0!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn{min-height:44px;padding:0 28px 0 20px!important;font-size:18px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn.light{padding:0 20px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result{max-width:230px;bottom:-12px!important;padding-top:9px!important;padding-bottom:9px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result strong{font-size:28px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result small{font-size:11px!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-result-mark{width:30px;height:30px}
+@media(max-width:1100px){html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn{padding:0 18px 0 13px!important;font-size:16px!important}html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .btn.light{padding:0 14px!important}}
+@media(max-width:900px){html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-media{width:min(470px,100%);justify-self:center}}
+/* Home challenge slide: slightly smaller video, more room around the buttons. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-video-frame{width:min(425px,100%)!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-actions{margin-top:52px!important;gap:18px}
+/* Home challenge slide: wider headline, same height. */
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) h2{width:fit-content!important;transform:scaleX(1.22);transform-origin:left center}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):before{top:auto!important;bottom:0!important}
+html body main #savvy-challenge-slide:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .challenge-copy>p{font-size:14px!important}

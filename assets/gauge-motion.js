@@ -1,7 +1,8 @@
-/* Phone only: the "Move the Needle" gauge launches on scroll, and START revs it into the red line before opening the booking page. */
+/* The "Move the Needle" gauge launches on scroll, and START revs it into the red line before opening the booking page. */
 (function(){
   var section=document.getElementById('growth-investment');
-  if(!section||!window.matchMedia('(max-width:700px)').matches||window.matchMedia('(prefers-reduced-motion:reduce)').matches||!window.IntersectionObserver)return;
+  if(!section||window.matchMedia('(prefers-reduced-motion:reduce)').matches||!window.IntersectionObserver)return;
+  var phone=window.matchMedia('(max-width:700px)').matches;
   var box=section.querySelector('.investment-gauge'), art=box&&box.querySelector('img.gauge-art'),
       row=box&&box.querySelector('.gauge-action-row'), start=box&&box.querySelector('.gauge-cta');
   if(!art||!row||!start)return;
@@ -29,7 +30,7 @@
 
     var style=document.createElement('style');
     style.textContent='#growth-investment .investment-gauge{position:relative}'+
-      '#growth-investment .gauge-streaks{position:absolute;left:calc(50% - 50vw);top:0;width:100vw;height:100%;pointer-events:none;z-index:0}'+
+      (phone?'#growth-investment .gauge-streaks{position:absolute;left:calc(50% - 50vw);top:0;width:100vw;height:100%;pointer-events:none;z-index:0}':'')+
       '#growth-investment .investment-gauge svg.gauge-art,#growth-investment .gauge-action-row{position:relative;z-index:1}'+
       '#growth-investment svg.gauge-art.revving{animation:gauge-shake .09s linear infinite}'+
       '@keyframes gauge-shake{50%{translate:2px -1px}}'+
@@ -39,7 +40,8 @@
       '@keyframes gauge-invite{0%{scale:1;outline:4px solid rgba(92,240,214,.9);outline-offset:6px}25%{scale:1.1}55%{scale:1}80%,100%{scale:1;outline:4px solid rgba(92,240,214,0);outline-offset:26px}}';
     document.head.appendChild(style);
     var cv=document.createElement('canvas'); cv.className='gauge-streaks'; cv.setAttribute('aria-hidden','true');
-    box.insertBefore(cv,box.firstChild);
+    // Phones: behind the gauge. Wider screens: across the whole section.
+    var home=phone?box:section; home.insertBefore(cv,home.firstChild);
     var ctx=cv.getContext('2d');
 
     var angle=ZERO, vel=0, began=0, last=0, lines=[], visible=false, running=false, revving=false, timer=0, rush=0;
@@ -64,10 +66,10 @@
       ctx.clearRect(0,0,w,h);
       // A slow drift while waiting; after START they wind up to full speed.
       rush=revving?Math.min(1,rush+dt*2.5):0;
-      var max=revving?80:14, speed=55+1900*rush*rush;
+      var max=(revving?80:14)*(phone?1:2), speed=55+1900*rush*rush;
       function add(x){lines.push({x:x,y:Math.random()*h*.8,l:30+Math.random()*90,s:.6+Math.random()*.8})}
       if(!lines.length) for(var i=0;i<max;i++) add(Math.random()*w); // already on screen as the section slides up
-      for(var n=revving?3:1;n>0;n--) if(lines.length<max && Math.random()<(revving?1:.03)) add(w+20);
+      for(var n=(revving?3:1)*(phone?1:2);n>0;n--) if(lines.length<max && Math.random()<(revving?1:.03)) add(w+20);
       lines=lines.filter(function(o){
         o.x-=o.s*speed*dt;
         var long=o.l*(1+1.5*rush), g=ctx.createLinearGradient(o.x,0,o.x+long,0);
