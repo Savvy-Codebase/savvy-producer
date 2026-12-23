@@ -32,9 +32,10 @@ html body .bio-section h2{margin:0 0 22px;font-size:min(8.2vw,38px);line-height:
 html body .bio-section h2 span.m{display:block;font-size:min(9.6vw,45px)}
 html body .bio-section h2 .bio-h2-sub{display:block;margin-top:6px;font-size:.72em;font-weight:300;letter-spacing:-.02em}
 html body .bio-section .bio-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 24px;padding:0;list-style:none}
-html body .bio-stats li{padding:16px 6px;border:1px solid #dfe8eb;border-top:3px solid #10a899;border-radius:12px;background:#fff;text-align:center;box-shadow:0 10px 26px #102b470d}
-html body .bio-stats strong{display:block;color:#0f2a40;font:800 min(8vw,34px)/1 Manrope,sans-serif;letter-spacing:-.03em}
-html body .bio-stats span{display:block;margin-top:8px;color:#526274;font-size:12px;font-weight:600;line-height:1.35;text-wrap:balance}
+html body .bio-stats li{display:flex;flex-direction:column;align-items:center;padding:18px 3px 16px;border:1px solid #dfe8eb;border-top:3px solid #10a899;border-radius:12px;background:#fff;text-align:center;box-shadow:0 10px 26px #102b470d}
+html body .bio-stats strong{display:flex;align-items:baseline;justify-content:center;gap:2px;height:34px;color:#0f2a40;font:800 min(8.2vw,34px)/34px Manrope,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+html body .bio-stats small{font-size:.45em;letter-spacing:0;color:#087f78}
+html body .bio-stats span{display:block;margin-top:10px;color:#43566b;font-size:min(3.9vw,16px);font-weight:700;letter-spacing:-.02em;line-height:1.3;white-space:nowrap}
 html body .bio-section .bio-copy{padding:0;border:0;border-radius:0;background:none;box-shadow:none}
 html body .bio-section .bio-short p{margin:0 0 16px;color:#43566b;font-size:17px;line-height:1.65;text-wrap:pretty}
 html body .bio-section .callout{order:1;margin:8px 0 0;padding:22px 20px;border-left-width:4px;font-size:18px;line-height:1.55}
@@ -51,9 +52,18 @@ html body main .brand-card .brand-number,html body main .brand-card.voxr .brand-
 html body main .brand-card h3,html body main .brand-card.voxr h3{margin:8px 0 4px;color:#0f2a40;font-size:20px}
 html body main .brand-card p,html body main .brand-card.voxr p{color:#43566b;font-size:15px;line-height:1.5}
 
-/* Closing card */
-html body main>.cta{padding:40px 0}
+/* Closing section: open on white, no card */
+html body main>.cta{padding:56px 0 60px;background:#fff}
 html body main>.cta .wrap{padding:0 6px}
-html body main>.cta .cta-box{padding:28px 22px}
-html body main>.cta .cta-box p{font-size:16px}
-html body main>.cta .cta-actions .btn{display:flex;width:100%;justify-content:center;font-size:17px}
+html body main>.cta .cta-box{padding:0;border-radius:0;background:none;box-shadow:none;color:#0f2a40;text-align:center}
+html body main>.cta .cta-box h2{margin:0;color:#0b1c33;font-size:min(10.4vw,48px);line-height:1.1;letter-spacing:-.04em}
+html body main>.cta .cta-box h2::after{content:"";display:block;width:56px;height:3px;margin:18px auto 0;border-radius:2px;background:#10a899}
+html body main>.cta .cta-box p{margin:18px auto 0;max-width:340px;color:#43566b;font-size:17px;line-height:1.65;text-wrap:balance}
+html body main>.cta .cta-actions{margin-top:26px}
+html body main>.cta .cta-actions .btn{display:flex;width:100%;justify-content:center;padding:17px 19px;border-radius:12px;font-size:17px}
+@media(max-width:350px){html body .bio-stats span{font-size:11.5px}}
+
+/* Tiles, photo and company cards open the booking page */
+html body .m-link{display:block;position:absolute;inset:0;z-index:2;border-radius:inherit;-webkit-tap-highlight-color:#10a89933}
+html body main>.hero .profile-panel,html body main>.hero .stats.m .stat,html body .bio-stats li,html body main .brand-card{position:relative}
+html body main>.hero .profile-panel .m-photo{bottom:auto;aspect-ratio:16/10;border-radius:14px}

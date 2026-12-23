@@ -99,3 +99,8 @@
 @media (max-width:700px) and (prefers-reduced-motion:reduce){
   .mobile-live-chat{animation:none}
 }
+
+/* Phones: no Savvy Chat bubble (hero or floating) on any page */
+@media (max-width:700px){
+  html body .mobile-live-chat,html body .hero .hero-grid .hero-actions .hero-chat-slot{display:none!important}
+}

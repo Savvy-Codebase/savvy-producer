@@ -1,0 +1,70 @@
+/* Phones only: booking page in the About page style, calendar open on white. */
+html body{display:block;background:#fff;color:#142b42;font-family:'DM Sans',sans-serif}
+html body:before{display:none}
+html body main{display:block;padding:0}
+html body main .booking-shell{width:100%;max-width:none}
+html body .booking-layout{display:block}
+
+/* Opening */
+html body .booking-shell .back-home{position:static;margin:14px 0 0 18px;padding:9px 13px;font-size:13px}
+html body .booking-shell{background:linear-gradient(120deg,#091a30,#0d2944 68%,#0d3a48)}
+html body .intro{max-width:none;padding:26px 21px 32px;text-align:left;color:#fff}
+html body .intro .eyebrow{font-size:11px;letter-spacing:.15em;color:#8cebd7}
+html body .intro h1{max-width:none;margin:18px 0 26px;color:#fff;font-family:Manrope,sans-serif;font-size:min(9.6vw,45px);line-height:1.14;letter-spacing:-.035em}
+html body .intro h1 .d{display:none}
+html body .intro h1 .m{display:block;color:#fff;font-size:min(13vw,60px)}
+html body .intro h1 .m .m-sub{display:block;margin-top:8px;color:#75dfca;font-size:min(7vw,32px);font-weight:300;letter-spacing:-.02em}
+html body .intro .call-process{margin:0;padding:0;border:0}
+html body .intro .call-process h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html body .intro .call-process ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+html body .intro .call-process li{display:flex;flex-direction:column;align-items:center;gap:9px;padding:14px 4px;border:1px solid #ffffff24;border-top:3px solid #10a899;border-radius:12px;background:#ffffff12;text-align:center}
+html body .intro .call-process li b{display:block;width:auto;height:auto;border:0;color:#8cebd7;font-size:13px}
+html body .intro .call-process li strong{font-size:min(3.8vw,16px);line-height:1.35;text-wrap:balance}
+
+/* Calendar: no card, straight on white */
+html body .booking-shell .booking-card{max-width:none;margin:0;overflow:visible;border:0;border-radius:0;background:#fff;box-shadow:none}
+html body .booking-card .booking-card-head{padding:34px 21px 0;border:0;background:none}
+html body .booking-card .card-head-top{align-items:center}
+html body .booking-card .card-head-top h2{font-size:min(6.8vw,30px);letter-spacing:-.035em}
+html body .booking-card .call-length{padding:8px 11px;font-size:12px}
+html body .booking-card .booking-card-head p{margin-top:10px;font-size:16px;line-height:1.5;color:#43566b}
+html body .booking-card .progress{gap:8px;margin-top:22px;padding-bottom:20px;border-bottom:1px solid #e2eaee}
+html body .booking-card .progress-step{gap:6px;font-size:12px}
+html body .booking-card .progress-step b{width:24px;height:24px;font-size:11px}
+html body .booking-card .calendar-body{padding:18px 21px 0}
+html body .booking-card .calendar-status{font-size:14px;line-height:1.5}
+html body .booking-card .days{gap:8px;margin:12px -21px 0;padding:3px 21px 12px;scrollbar-width:none;scroll-padding:0 21px}
+html body .booking-card .days button{min-width:68px;padding:11px 6px;border-radius:12px;font-size:12px}
+html body .booking-card .days button b{font-size:23px}
+html body .booking-card .time-label{margin:14px 0 0;font-size:14px}
+html body .booking-card .times{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:11px}
+html body .booking-card .times button{min-height:48px;padding:6px 3px;border-radius:10px;font-size:14px}
+html body .booking-card .tz-note{margin-top:13px;font-size:12px}
+
+/* Details form and confirmation */
+html body .booking-card .contact-form{gap:14px;margin:0;padding:0;border:0}
+html body .booking-card .selected-time{padding:14px 16px;border:1px solid #cfe9e3;border-radius:12px;background:#f0faf8;font-size:16px}
+html body .booking-card .form-grid{grid-template-columns:1fr;gap:12px}
+html body .booking-card .contact-form label{grid-column:auto;gap:6px;font-size:13px}
+html body .booking-card .contact-form label input:not([type=checkbox]){padding:13px 14px;border-radius:10px;font-size:16px}
+html body .booking-card .consent-row{font-size:13px!important}
+html body .booking-card .consent-row input{width:19px;height:19px}
+html body .booking-card .form-error{font-size:14px}
+html body .booking-card .form-actions{flex-direction:column;align-items:stretch}
+html body .booking-card .form-actions .btn{min-height:52px;border-radius:12px;font-size:15px}
+html body .booking-card .success-panel{padding:14px 0 6px}
+html body .booking-card .success-panel h3{font-size:26px}
+html body .booking-card .success-panel p{font-size:16px}
+
+/* Help line */
+html body .booking-card .booking-help{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin:26px 21px 0;padding:20px 0 32px;border:0;border-top:1px solid #e2eaee;border-radius:0;background:none;font-size:14px;text-align:center}
+html body .booking-card .booking-help strong{margin-bottom:3px;font-size:15px}
+html body .booking-card .booking-help a{padding:14px;border:1px solid #087f78;border-radius:12px;font-size:15px;font-weight:800}
+html body .calendar-body:has(.contact-form:not([hidden])) .calendar-status{display:none}
+html body .intro .call-process li strong .d{display:none}
+html body .intro .call-process li strong .m{display:inline}
+html body .booking-card .booking-help .d{display:none}
+html body .booking-card .booking-help a.m{display:block}
+html body .booking-card .booking-help a.help-chat{background:#087f78;color:#fff}
+/* The Savvy Chat button above replaces the floating one on this page */
+html body .mobile-live-chat{display:none!important}

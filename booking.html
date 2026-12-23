@@ -66,20 +66,23 @@ main{position:relative;flex:1;display:flex;align-items:center;padding:38px 0 48p
 .call-process li strong{color:#fff;font:800 20px/1.3 Manrope,system-ui,sans-serif}
 @media(max-width:700px){.intro h1{margin-bottom:22px}.call-process{padding-top:16px}.call-process h2{margin-bottom:15px}.call-process ol{gap:13px}.call-process li{grid-template-columns:32px minmax(0,1fr);gap:12px}.call-process li b{width:32px;height:32px}.call-process li strong{font-size:17px}}
 </style>
-  <link rel="stylesheet" href="assets/mobile-chat.css">
+  <link rel="stylesheet" href="assets/mobile-chat.css?v=8">
   <script src="assets/mobile-chat.js" defer></script>
 <link rel="stylesheet" href="assets/mobile-eyebrows.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap" media="(max-width:700px)">
+<link rel="stylesheet" href="assets/mobile-booking.css?v=7" media="(max-width:700px)">
+<style>.m{display:none}</style>
 </head>
 <body>
 <main>
 <div class="wrap booking-shell"><a class="back-home" href="index.html#top"><span aria-hidden="true">←</span> Back to Home</a>
 <div class="booking-layout">
-<section class="intro" aria-labelledby="booking-title"><span class="eyebrow">Savvy Producer · Growth call</span><h1 id="booking-title">A focused conversation about <span>your agency.</span></h1><div class="call-process" aria-labelledby="call-process-title"><h2 id="call-process-title">The conversation</h2><ol><li><b>01</b><strong>Your goals</strong></li><li><b>02</b><strong>What’s working</strong></li><li><b>03</b><strong>A practical next step</strong></li></ol></div></section>
+<section class="intro" aria-labelledby="booking-title"><span class="eyebrow">Savvy Producer · Growth call</span><h1 id="booking-title"><span class="d">A focused conversation about <span>your agency.</span></span><span class="m">Let’s talk. <span class="m-sub">A call focused on</span></span></h1><div class="call-process" aria-labelledby="call-process-title"><h2 id="call-process-title">The conversation</h2><ol><li><b>01</b><strong>Your goals</strong></li><li><b>02</b><strong>What’s working</strong></li><li><b>03</b><strong><span class="d">A practical next step</span><span class="m">Practical next step</span></strong></li></ol></div></section>
 <section class="booking-card" aria-labelledby="calendar-title"><header class="booking-card-head"><div class="card-head-top"><h2 id="calendar-title">Choose your time</h2><span class="call-length"><i aria-hidden="true"></i>30 minutes</span></div><p>Choose an open day, then select a start time.</p><div class="progress" aria-label="Booking steps"><span class="progress-step is-active" id="progress-time"><b>1</b>Time</span><span class="progress-line"></span><span class="progress-step" id="progress-details"><b>2</b>Your details</span><span class="progress-line"></span><span class="progress-step" id="progress-confirm"><b>3</b>Confirmed</span></div></header>
 <div class="calendar-body"><p class="calendar-status" id="calendar-status" role="status" aria-live="polite" data-state="loading">Loading available times…</p><div class="calendar-step" id="calendar-step"><div class="days" id="booking-days" aria-label="Available days"></div><p class="time-label" id="time-label">Available times</p><div class="times" id="booking-times" aria-label="Available times"></div><p class="tz-note" id="timezone-note"></p></div>
 <form class="contact-form" id="booking-form" hidden novalidate><p class="selected-time" id="selected-time"></p><div class="form-grid"><label class="full">Full name<input name="name" type="text" autocomplete="name" maxlength="100" required></label><label>Email address<input name="email" type="email" autocomplete="email" maxlength="200" required></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="30" required></label></div><label class="consent-row"><input name="consent" type="checkbox" required><span>I agree that the Savvy team may contact me by phone and email about this call. See the <a href="privacy.html" target="_blank" rel="noopener">privacy notice</a>.</span></label><p class="form-error" id="form-error" role="alert"></p><div class="form-actions"><button class="btn" type="submit" id="confirm-booking">Confirm booking <span aria-hidden="true">→</span></button><button class="btn btn-secondary" type="button" id="change-time">Choose another time</button></div></form>
 <div class="success-panel" id="booking-success" role="status" aria-live="polite" hidden><span class="success-mark" aria-hidden="true">✓</span><h3>You’re booked.</h3><p id="success-message"></p></div></div>
-<div class="booking-help"><div><strong>Need help booking?</strong> Call 1 (502) 806-8612 or email hello@savvyleads.io.</div><a href="tel:+15028068612">Call Savvy →</a></div></section>
+<div class="booking-help"><div><strong>Need help booking?</strong><span class="d"> Call 1 (502) 806-8612 or email hello@savvyleads.io.</span></div><a class="d" href="tel:+15028068612">Call Savvy →</a><a class="m help-chat" href="index.html?chat=web#top">Savvy Chat</a><a class="m" href="tel:+15028068612">Call us</a></div></section>
 </div></div>
 </main>
 <script>
