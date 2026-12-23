@@ -1,0 +1,57 @@
+/* Phones only: About page styled after the home page's About section. */
+html body .d{display:none!important}
+html body span.m{display:inline}
+html body div.bio-short{display:block}
+
+/* Opening: eyebrow, headline, photo, name, figures, short intro */
+html body main>.hero{background:radial-gradient(ellipse at 82% 30%,#155367 0%,transparent 42%),linear-gradient(120deg,#091a30,#0d2944 68%,#0d3a48)}
+html body main>.hero .hero-layout{display:flex;flex-direction:column;align-items:stretch;padding:36px 6px 44px}
+html body main>.hero .hero-grid,html body main>.hero .hero-grid>div{display:contents}
+html body main>.hero .eyebrow{order:1;align-self:flex-start}
+html body main>.hero h1{order:2;margin:22px 0 0;font-size:min(9.6vw,45px);line-height:1.14;letter-spacing:-.035em}
+html body main>.hero .hero-title-sub{display:block;margin-top:6px;font-size:.81em;font-weight:500;white-space:normal}
+html body main>.hero .profile-panel{order:3;margin-top:20px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+html body main>.hero .profile-photo{display:block;width:100%;aspect-ratio:16/10;margin:0;object-fit:cover;object-position:center top;border-radius:14px}
+html body main>.hero .profile-top{gap:11px;padding-top:16px}
+html body main>.hero .monogram{width:52px;height:52px;border-radius:12px;font-size:19px}
+html body main>.hero .profile-name{margin:0;font-size:min(5.4vw,23px)}
+html body main>.hero .profile-role{margin:2px 0 0;font-size:min(3.4vw,13px)}
+html body main>.hero .stats.m{order:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:24px 0 0;padding:0;border:0}
+html body main>.hero .stats.m .stat{grid-column:auto;min-height:0;padding:16px 4px;border:1px solid #ffffff24;border-top:3px solid #10a899;border-radius:12px;background:#ffffff12;text-align:center}
+html body main>.hero .stats.m .stat strong{display:block;font-size:min(5.1vw,24px);line-height:1.2}
+html body main>.hero .stats.m .stat span{display:block;margin-top:8px;font-size:min(4.3vw,18px);font-weight:700;letter-spacing:-.025em;line-height:1.35;white-space:nowrap;color:#c8d8e0}
+html body main>.hero .hero-copy{order:5;max-width:none;margin:24px 0 0;color:#fff;font-size:min(4.65vw,19px);font-weight:300;line-height:1.65;text-wrap:pretty}
+
+/* Story */
+html body main>.section.bio-section{padding:48px 0}
+html body .bio-section .bio-grid{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 6px}
+html body .bio-section .bio-intro{display:contents}
+html body .bio-section .section-label,html body main .ecosystem-head .section-label{display:flex;align-items:center;margin:0 0 18px;font-size:11px;letter-spacing:.15em}
+html body .bio-section .section-label::before,html body main .ecosystem-head .section-label::before{content:"";flex:none;width:23px;height:2px;margin-right:10px;border-radius:2px;background:#10a899}
+html body .bio-section h2{margin:0 0 22px;font-size:min(8.2vw,38px);line-height:1.14;letter-spacing:-.035em;text-wrap:balance}
+html body .bio-section .bio-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 24px;padding:0;list-style:none}
+html body .bio-stats li{padding:16px 6px;border:1px solid #dfe8eb;border-top:3px solid #10a899;border-radius:12px;background:#fff;text-align:center;box-shadow:0 10px 26px #102b470d}
+html body .bio-stats strong{display:block;color:#0f2a40;font:800 min(8vw,34px)/1 Manrope,sans-serif;letter-spacing:-.03em}
+html body .bio-stats span{display:block;margin-top:8px;color:#526274;font-size:12px;font-weight:600;line-height:1.35;text-wrap:balance}
+html body .bio-section .bio-copy{padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+html body .bio-section .bio-short p{margin:0 0 16px;color:#43566b;font-size:17px;line-height:1.65;text-wrap:pretty}
+html body .bio-section .callout{order:1;margin:8px 0 0;padding:22px 20px;border-left-width:4px;font-size:18px;line-height:1.55}
+
+/* Ecosystem */
+html body main>.section.soft{padding:48px 0;background:linear-gradient(120deg,#091a30,#0d2944 68%,#0d3a48);color:#fff}
+html body main .ecosystem-head{margin:0 0 24px;padding:0 6px}
+html body main .ecosystem-head .section-label{color:#8cebd7}
+html body main .ecosystem-head h2{margin:0;color:#fff;font-size:min(8.2vw,38px);line-height:1.14;letter-spacing:-.035em;text-wrap:balance}
+html body main .ecosystem-head>p:last-child{margin:14px 0 0;color:#c8d8e0;font-size:17px;line-height:1.6;text-wrap:pretty}
+html body main .brand-grid{gap:10px;padding:0 6px}
+html body main .brand-card{min-height:0;padding:18px 20px;border:1px solid #ffffff24;border-left:3px solid #10a899;border-radius:12px;background:#ffffff12;box-shadow:none;transform:none}
+html body main .brand-card .brand-number{color:#8cebd7}
+html body main .brand-card h3{margin:8px 0 4px;color:#fff;font-size:20px}
+html body main .brand-card p{color:#c8d8e0;font-size:15px;line-height:1.5}
+
+/* Closing card */
+html body main>.cta{padding:40px 0}
+html body main>.cta .wrap{padding:0 6px}
+html body main>.cta .cta-box{padding:28px 22px}
+html body main>.cta .cta-box p{font-size:16px}
+html body main>.cta .cta-actions .btn{display:flex;width:100%;justify-content:center;font-size:17px}
