@@ -120,3 +120,17 @@ html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is
 /* "Put learning into action" stays on one line */
 @media(max-width:700px){html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #result-title{font-size:min(36px,8.6vw)!important}html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) #result-title .title-line{display:block!important;white-space:nowrap!important}}
 @media(max-width:700px){html body .phone-nowrap{white-space:nowrap!important}}
+/* Larger event details that fill the band */
+@media(max-width:700px){
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-grid{display:grid!important;grid-template-columns:1fr!important;margin-left:22px!important;margin-right:22px!important;width:auto!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-item{display:flex!important;align-items:center!important;gap:18px!important;padding:30px 0!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-icon{width:60px!important;height:60px!important;flex:0 0 60px!important;font-size:28px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-item strong{display:block!important;font-size:min(34px,8.6vw)!important;line-height:1.05!important;white-space:nowrap!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-item small{display:block!important;font-size:17px!important;line-height:1.45!important;margin-top:8px!important}
+}
+@media(max-width:360px){
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-item{gap:14px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-icon{width:46px!important;height:46px!important;flex-basis:46px!important;font-size:22px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-item strong{font-size:25px!important}
+html body main:is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*):is(#_,*) .proof .proof-item small{font-size:13.5px!important}
+}
