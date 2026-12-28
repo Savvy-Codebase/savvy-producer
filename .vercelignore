@@ -1,0 +1,14 @@
+# Only the public site ships to Vercel. Everything else in the repo
+# (notes, reports, scripts, mockups) stays off the web.
+/*
+!index.html
+!about.html
+!booking.html
+!privacy.html
+!terms.html
+!75k
+!api
+!assets
+!hero-rocket.png
+!vercel.json
+!package.json

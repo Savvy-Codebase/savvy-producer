@@ -23,3 +23,10 @@
 .sp-footer .sp-footer-bottom-address{margin:14px 0 0;text-align:center;color:#8ea1b2;font:normal 11px/1.6 'DM Sans',sans-serif}
 @media(max-width:900px){.sp-footer .sp-footgrid{grid-template-columns:1.3fr 1fr 1fr}.sp-footer .sp-footer-contact{grid-column:3;grid-row:1/span 2}}
 @media(max-width:700px){.sp-footer .sp-footer-wrap{width:min(100% - 30px,560px)}.sp-footer .sp-footgrid{grid-template-columns:1fr 1fr;gap:25px}.sp-footer .sp-footgrid>div:first-child{grid-column:1/-1}.sp-footer .sp-footer-contact{grid-column:2;grid-row:3}.sp-footer .sp-legal{flex-wrap:wrap}}
+/* Results disclaimers (Dec 28) */
+.sp-results-note{margin:14px 0 0;font-size:12px;line-height:1.55;font-weight:400;opacity:.72;color:inherit;max-width:760px}
+.sp-results-note--center{margin:26px auto 0;text-align:center}
+#savvy-challenge-slide .sp-challenge-note{order:20}
+.sp-footer .sp-footer-disclaimer{margin:12px 0 0;text-align:center;color:#8ea1b2;font:normal 10px/1.6 'DM Sans',sans-serif}
+@media(min-width:701px){.sp-mobile-only{display:none}}
+@media(max-width:700px){.sp-results-note{font-size:12px;margin-top:12px}#savvy-challenge-slide .sp-challenge-note{text-align:left;margin-top:18px}}
