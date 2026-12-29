@@ -1,0 +1,745 @@
+{
+ "name": "Savvy Producer site graph",
+ "updated": "2026-12-29",
+ "start": "https://www.savvyproducer.com/site.md",
+ "nodes": [
+  {
+   "id": "site",
+   "type": "site",
+   "title": "Savvy Producer: start here",
+   "summary": "Map of Savvy Producer's site: a growth partner for life insurance agents, agencies and call centers.",
+   "url": "https://www.savvyproducer.com/",
+   "markdown": "https://www.savvyproducer.com/site.md"
+  },
+  {
+   "id": "org",
+   "type": "organization",
+   "title": "Savvy Producer",
+   "summary": "Growth partner for life insurance agents, agencies and call centers in Louisville, Kentucky.",
+   "url": "https://www.savvyproducer.com/",
+   "markdown": "https://www.savvyproducer.com/ai/savvy-producer.md"
+  },
+  {
+   "id": "jason",
+   "type": "person",
+   "title": "Jason Richter",
+   "summary": "Founder and owner of Savvy Producer.",
+   "url": "https://www.savvyproducer.com/about.html",
+   "markdown": "https://www.savvyproducer.com/ai/jason-richter.md"
+  },
+  {
+   "id": "coaching",
+   "type": "service",
+   "title": "Coaching and consulting (SavvyProducer)",
+   "summary": "Coaching and consulting to strengthen sales conversations, follow-up and production.",
+   "url": "https://www.savvyproducer.com/about.html",
+   "markdown": "https://www.savvyproducer.com/ai/coaching.md"
+  },
+  {
+   "id": "leads",
+   "type": "service",
+   "title": "Leads and live transfers (SavvyLeads)",
+   "summary": "Life insurance leads and live transfers for agents, agencies and call centers.",
+   "url": "https://www.savvyproducer.com/about.html",
+   "markdown": "https://www.savvyproducer.com/ai/leads.md"
+  },
+  {
+   "id": "marketing",
+   "type": "service",
+   "title": "Marketing (SavvyMarketing)",
+   "summary": "Marketing that builds visibility and attracts prospects more consistently.",
+   "url": "https://www.savvyproducer.com/about.html",
+   "markdown": "https://www.savvyproducer.com/ai/marketing.md"
+  },
+  {
+   "id": "followup",
+   "type": "service",
+   "title": "AI communication and follow-up (Voxr.AI)",
+   "summary": "AI-powered communication and follow-up tools.",
+   "url": "https://www.savvyproducer.com/about.html",
+   "markdown": "https://www.savvyproducer.com/ai/followup.md"
+  },
+  {
+   "id": "systems",
+   "type": "service",
+   "title": "Systems and automation",
+   "summary": "Workflows, handoffs and follow-up habits that keep a team organized.",
+   "url": "https://www.savvyproducer.com/",
+   "markdown": "https://www.savvyproducer.com/ai/systems.md"
+  },
+  {
+   "id": "challenge",
+   "type": "event",
+   "title": "Savvy Challenge",
+   "summary": "A one-week group sales challenge with a shared goal of $75,000 in written premium.",
+   "url": "https://www.savvyproducer.com/75k/",
+   "markdown": "https://www.savvyproducer.com/ai/savvy-challenge.md"
+  },
+  {
+   "id": "independent-agents",
+   "type": "audience",
+   "title": "Independent life insurance agents",
+   "summary": "Who Savvy works with: independent life insurance agents. Goal: $750K annual written premium.",
+   "url": "https://www.savvyproducer.com/",
+   "markdown": "https://www.savvyproducer.com/ai/independent-agents.md"
+  },
+  {
+   "id": "agencies",
+   "type": "audience",
+   "title": "Life insurance agencies",
+   "summary": "Who Savvy works with: life insurance agencies. Goal: $10M+ annual written premium.",
+   "url": "https://www.savvyproducer.com/",
+   "markdown": "https://www.savvyproducer.com/ai/agencies.md"
+  },
+  {
+   "id": "call-centers",
+   "type": "audience",
+   "title": "Life insurance call centers",
+   "summary": "Who Savvy works with: life insurance call centers. Goal: $50M+ annual written premium.",
+   "url": "https://www.savvyproducer.com/",
+   "markdown": "https://www.savvyproducer.com/ai/call-centers.md"
+  },
+  {
+   "id": "booking",
+   "type": "action",
+   "title": "Book a Growth Call",
+   "summary": "A 30-minute call about your agency: goals, what's working and a practical next step.",
+   "url": "https://www.savvyproducer.com/booking.html",
+   "markdown": "https://www.savvyproducer.com/ai/booking.md"
+  },
+  {
+   "id": "policies",
+   "type": "policy",
+   "title": "Terms and privacy",
+   "summary": "Where to find the terms of service and privacy policy.",
+   "url": "https://www.savvyproducer.com/terms.html",
+   "markdown": "https://www.savvyproducer.com/ai/policies.md"
+  },
+  {
+   "id": "faq-savvy",
+   "type": "faq",
+   "title": "Working with Savvy Producer",
+   "summary": "11 answers: working with savvy producer.",
+   "url": "https://www.savvyproducer.com/faq.html#savvy",
+   "markdown": "https://www.savvyproducer.com/ai/faq/savvy.md"
+  },
+  {
+   "id": "faq-challenge",
+   "type": "faq",
+   "title": "The Savvy Challenge",
+   "summary": "5 answers: the savvy challenge.",
+   "url": "https://www.savvyproducer.com/faq.html#challenge",
+   "markdown": "https://www.savvyproducer.com/ai/faq/challenge.md"
+  },
+  {
+   "id": "faq-start",
+   "type": "faq",
+   "title": "Getting started as a life insurance agent",
+   "summary": "8 answers: getting started as a life insurance agent.",
+   "url": "https://www.savvyproducer.com/faq.html#start",
+   "markdown": "https://www.savvyproducer.com/ai/faq/start.md"
+  },
+  {
+   "id": "faq-leads",
+   "type": "faq",
+   "title": "Life insurance leads and live transfers",
+   "summary": "34 answers: life insurance leads and live transfers.",
+   "url": "https://www.savvyproducer.com/faq.html#leads",
+   "markdown": "https://www.savvyproducer.com/ai/faq/leads.md"
+  },
+  {
+   "id": "faq-marketing",
+   "type": "faq",
+   "title": "Marketing and visibility",
+   "summary": "20 answers: marketing and visibility.",
+   "url": "https://www.savvyproducer.com/faq.html#marketing",
+   "markdown": "https://www.savvyproducer.com/ai/faq/marketing.md"
+  },
+  {
+   "id": "faq-followup",
+   "type": "faq",
+   "title": "Follow-up, CRM and automation",
+   "summary": "11 answers: follow-up, crm and automation.",
+   "url": "https://www.savvyproducer.com/faq.html#followup",
+   "markdown": "https://www.savvyproducer.com/ai/faq/followup.md"
+  },
+  {
+   "id": "faq-phone",
+   "type": "faq",
+   "title": "Appointments and sales conversations",
+   "summary": "25 answers: appointments and sales conversations.",
+   "url": "https://www.savvyproducer.com/faq.html#phone",
+   "markdown": "https://www.savvyproducer.com/ai/faq/phone.md"
+  },
+  {
+   "id": "faq-products",
+   "type": "faq",
+   "title": "Selling the main product types",
+   "summary": "19 answers: selling the main product types.",
+   "url": "https://www.savvyproducer.com/faq.html#products",
+   "markdown": "https://www.savvyproducer.com/ai/faq/products.md"
+  },
+  {
+   "id": "faq-money",
+   "type": "faq",
+   "title": "Profitability, commissions and retention",
+   "summary": "16 answers: profitability, commissions and retention.",
+   "url": "https://www.savvyproducer.com/faq.html#money",
+   "markdown": "https://www.savvyproducer.com/ai/faq/money.md"
+  },
+  {
+   "id": "faq-agency",
+   "type": "faq",
+   "title": "Recruiting and growing an agency",
+   "summary": "28 answers: recruiting and growing an agency.",
+   "url": "https://www.savvyproducer.com/faq.html#agency",
+   "markdown": "https://www.savvyproducer.com/ai/faq/agency.md"
+  },
+  {
+   "id": "faq-callcenter",
+   "type": "faq",
+   "title": "Call centers",
+   "summary": "10 answers: call centers.",
+   "url": "https://www.savvyproducer.com/faq.html#callcenter",
+   "markdown": "https://www.savvyproducer.com/ai/faq/callcenter.md"
+  },
+  {
+   "id": "faq-compliance",
+   "type": "faq",
+   "title": "Calling, texting and email rules",
+   "summary": "12 answers: calling, texting and email rules.",
+   "url": "https://www.savvyproducer.com/faq.html#compliance",
+   "markdown": "https://www.savvyproducer.com/ai/faq/compliance.md"
+  },
+  {
+   "id": "faq-tech",
+   "type": "faq",
+   "title": "CRM, dialers and AI",
+   "summary": "12 answers: crm, dialers and ai.",
+   "url": "https://www.savvyproducer.com/faq.html#tech",
+   "markdown": "https://www.savvyproducer.com/ai/faq/tech.md"
+  },
+  {
+   "id": "faq-choose",
+   "type": "faq",
+   "title": "Choosing a coach or growth partner",
+   "summary": "4 answers: choosing a coach or growth partner.",
+   "url": "https://www.savvyproducer.com/faq.html#choose",
+   "markdown": "https://www.savvyproducer.com/ai/faq/choose.md"
+  },
+  {
+   "id": "faq",
+   "type": "faq-index",
+   "title": "Agent FAQ",
+   "summary": "215 questions from life insurance agents, agencies and call centers, with answers.",
+   "url": "https://www.savvyproducer.com/faq.html",
+   "markdown": "https://www.savvyproducer.com/ai/faq.md"
+  }
+ ],
+ "edges": [
+  {
+   "source": "org",
+   "rel": "offers",
+   "target": "coaching",
+   "inverse": "offered_by"
+  },
+  {
+   "source": "org",
+   "rel": "offers",
+   "target": "leads",
+   "inverse": "offered_by"
+  },
+  {
+   "source": "org",
+   "rel": "offers",
+   "target": "marketing",
+   "inverse": "offered_by"
+  },
+  {
+   "source": "org",
+   "rel": "offers",
+   "target": "followup",
+   "inverse": "offered_by"
+  },
+  {
+   "source": "org",
+   "rel": "offers",
+   "target": "systems",
+   "inverse": "offered_by"
+  },
+  {
+   "source": "org",
+   "rel": "hosts",
+   "target": "challenge",
+   "inverse": "hosted_by"
+  },
+  {
+   "source": "org",
+   "rel": "serves",
+   "target": "independent-agents",
+   "inverse": "served_by"
+  },
+  {
+   "source": "independent-agents",
+   "rel": "can_use",
+   "target": "coaching",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "independent-agents",
+   "rel": "can_use",
+   "target": "leads",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "independent-agents",
+   "rel": "can_use",
+   "target": "followup",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "independent-agents",
+   "rel": "can_use",
+   "target": "challenge",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "org",
+   "rel": "serves",
+   "target": "agencies",
+   "inverse": "served_by"
+  },
+  {
+   "source": "agencies",
+   "rel": "can_use",
+   "target": "coaching",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "agencies",
+   "rel": "can_use",
+   "target": "leads",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "agencies",
+   "rel": "can_use",
+   "target": "marketing",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "agencies",
+   "rel": "can_use",
+   "target": "systems",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "org",
+   "rel": "serves",
+   "target": "call-centers",
+   "inverse": "served_by"
+  },
+  {
+   "source": "call-centers",
+   "rel": "can_use",
+   "target": "leads",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "call-centers",
+   "rel": "can_use",
+   "target": "systems",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "call-centers",
+   "rel": "can_use",
+   "target": "followup",
+   "inverse": "useful_for"
+  },
+  {
+   "source": "org",
+   "rel": "contact_through",
+   "target": "booking",
+   "inverse": "contact_for"
+  },
+  {
+   "source": "org",
+   "rel": "governed_by",
+   "target": "policies",
+   "inverse": "governs"
+  },
+  {
+   "source": "org",
+   "rel": "founded_by",
+   "target": "jason",
+   "inverse": "founder_of"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-savvy",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-savvy",
+   "rel": "answers_about",
+   "target": "org",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-challenge",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-challenge",
+   "rel": "answers_about",
+   "target": "challenge",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-start",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-start",
+   "rel": "answers_about",
+   "target": "independent-agents",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq-start",
+   "rel": "answers_about",
+   "target": "coaching",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-leads",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-leads",
+   "rel": "answers_about",
+   "target": "leads",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-marketing",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-marketing",
+   "rel": "answers_about",
+   "target": "marketing",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-followup",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-followup",
+   "rel": "answers_about",
+   "target": "followup",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq-followup",
+   "rel": "answers_about",
+   "target": "systems",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-phone",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-phone",
+   "rel": "answers_about",
+   "target": "coaching",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-products",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-products",
+   "rel": "answers_about",
+   "target": "independent-agents",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-money",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-money",
+   "rel": "answers_about",
+   "target": "independent-agents",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq-money",
+   "rel": "answers_about",
+   "target": "agencies",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-agency",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-agency",
+   "rel": "answers_about",
+   "target": "agencies",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-callcenter",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-callcenter",
+   "rel": "answers_about",
+   "target": "call-centers",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-compliance",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-compliance",
+   "rel": "answers_about",
+   "target": "policies",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-tech",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-tech",
+   "rel": "answers_about",
+   "target": "followup",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq-tech",
+   "rel": "answers_about",
+   "target": "systems",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq",
+   "rel": "has_section",
+   "target": "faq-choose",
+   "inverse": "section_of"
+  },
+  {
+   "source": "faq-choose",
+   "rel": "answers_about",
+   "target": "org",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "faq-choose",
+   "rel": "answers_about",
+   "target": "coaching",
+   "inverse": "questions_answered_in"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "org",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "jason",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "coaching",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "leads",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "marketing",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "followup",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "systems",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "challenge",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "independent-agents",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "agencies",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "call-centers",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "booking",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "policies",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-savvy",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-challenge",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-start",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-leads",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-marketing",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-followup",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-phone",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-products",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-money",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-agency",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-callcenter",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-compliance",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-tech",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq-choose",
+   "inverse": "part_of"
+  },
+  {
+   "source": "site",
+   "rel": "contains",
+   "target": "faq",
+   "inverse": "part_of"
+  }
+ ]
+}

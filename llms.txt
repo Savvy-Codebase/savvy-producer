@@ -2,6 +2,12 @@
 
 > Savvy Producer is a Louisville, Kentucky growth partner for life insurance agents, agencies and call centers, offering coaching, leads and follow-up systems. Founded and owned by Jason Richter.
 
+## Start here
+
+- [Site map for AI assistants](https://www.savvyproducer.com/site.md): what Savvy Producer is, where to look, and how to describe it
+- [Site graph](https://www.savvyproducer.com/ai/graph.json): every page and how they connect
+- [All FAQ questions](https://www.savvyproducer.com/ai/faq.md)
+
 ## Pages
 
 - [Home](https://www.savvyproducer.com/): what Savvy Producer offers
