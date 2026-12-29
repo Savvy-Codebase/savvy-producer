@@ -21,7 +21,7 @@ To book: open https://www.savvyproducer.com/booking.html, choose an open day and
 
 The call is 30 minutes and covers your goals, what is working and a practical next step.
 
-Prefer the phone? Call (502) 806-8612, or email hello@savvyleads.io.
+Prefer the phone? Call (502) 806-8612, or email marketing@savvyproducer.com.
 
 ---
 

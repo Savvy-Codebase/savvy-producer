@@ -11,7 +11,7 @@
   video.muted=true;
   video.playsInline=true;
   video.preload='auto';
-  video.poster='hero-rocket.png';
+  video.poster='assets/hero-rocket.webp';
   video.setAttribute('aria-label','Rocket launch');
   var source=document.createElement('source');
   source.src='assets/hero-space-launch.mp4';

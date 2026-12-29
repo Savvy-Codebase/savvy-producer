@@ -80,7 +80,7 @@ Savvy Producer is the umbrella brand for a connected ecosystem built to support 
 
 - Pricing starts at $597
 - Phone: (502) 806-8612
-- Email: hello@savvyleads.io
+- Email: marketing@savvyproducer.com
 - Address: 2200 Envoy Circle, Louisville, KY 40299
 
 ## How working together starts
@@ -167,7 +167,7 @@ To book: open {BOOK}, choose an open day and start time, then enter your name, e
 
 The call is 30 minutes and covers your goals, what is working and a practical next step.
 
-Prefer the phone? Call (502) 806-8612, or email hello@savvyleads.io.
+Prefer the phone? Call (502) 806-8612, or email marketing@savvyproducer.com.
 """)
 link("org", "contact_through", "booking", "contact_for")
 
