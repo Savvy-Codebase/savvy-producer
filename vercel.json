@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "savvy-producer.vercel.app" }],
+      "destination": "https://www.savvyproducer.com/:path*",
+      "permanent": true
+    }
+  ]
+}

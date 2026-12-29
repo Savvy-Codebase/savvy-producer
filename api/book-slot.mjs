@@ -2,6 +2,7 @@ const GHL = "https://services.leadconnectorhq.com";
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_REQUESTS_PER_WINDOW = 6;
 const requestCounts = new Map();
+const HEARD = new Set(["search", "ai", "social", "youtube", "podcast", "event", "referral", "other"]);
 
 function json(body, status = 200) {
   return Response.json(body, {
@@ -33,6 +34,7 @@ function cleanLead(raw) {
     email: text(raw?.email, 200).toLowerCase(),
     phone: text(raw?.phone, 30).replace(/[^\d+]/g, ""),
     company: text(raw?.company, 150),
+    heard: HEARD.has(raw?.heard) ? raw.heard : "",
   };
   const digits = lead.phone.replace(/\D/g, "");
   if (!lead.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(lead.email)) return null;
@@ -58,7 +60,7 @@ async function createContact(lead) {
       companyName: lead.company || undefined,
       locationId: process.env.GHL_LOCATION_ID,
       source: "savvy-website-calendar",
-      tags: ["savvy-website-lead", "calendar-consented"],
+      tags: ["savvy-website-lead", "calendar-consented", ...(lead.heard ? [`heard-${lead.heard}`] : [])],
     }),
   });
   const data = await res.json().catch(() => ({}));
